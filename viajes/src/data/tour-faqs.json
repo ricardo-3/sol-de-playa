@@ -1,0 +1,130 @@
+{
+  "arraial-do-cabo": [
+    {
+      "question": "¿Cuál es el precio final con las tasas obligatorias?",
+      "answer": "La excursión cuesta desde R$ 240 por persona. Se suman R$ 15 de reserva ecológica (en efectivo) y R$ 10 de entrada a Arraial. El total es desde R$ 265 por persona, sin consumos ni servicios opcionales."
+    },
+    {
+      "question": "¿Qué incluye el paseo?",
+      "answer": "Traslado de ida y vuelta desde Búzios, conexión al muelle, navegación en barco de dos pisos con tobogán, bote de apoyo, flotadores, chalecos salvavidas, baños, entretenimiento, guías autorizados y almuerzo buffet frente a la playa."
+    },
+    {
+      "question": "¿Qué gastos se pagan aparte?",
+      "answer": "Además de las tasas obligatorias, son opcionales el equipo de snorkel y los chalecos para buceo, la fotografía profesional y los consumos a bordo. Las bebidas y los postres del restaurante tampoco están incluidos."
+    },
+    {
+      "question": "¿A qué hora sale y cuánto dura?",
+      "answer": "La recogida en las posadas de Búzios comienza a las 08:15 h. Son aproximadamente 4 horas de navegación, más los traslados terrestres, el almuerzo y la parada en Praia do Foguete. El horario exacto de recogida se coordina con la agencia."
+    },
+    {
+      "question": "¿Es necesario saber nadar?",
+      "answer": "No. Los desembarcos se realizan con botes de apoyo y chalecos salvavidas. Hay chalecos para adultos y niños. El snorkel es opcional."
+    },
+    {
+      "question": "¿Está garantizado el desembarco en Ilha do Farol?",
+      "answer": "El desembarco en Ilha do Farol depende de la autorización de la Marina. El itinerario puede modificarse o cancelarse por las condiciones climáticas o marítimas."
+    },
+    {
+      "question": "¿Qué debo llevar al paseo?",
+      "answer": "Traje de baño, ropa liviana, toalla, protector solar y efectivo para la reserva ecológica. No se permiten conservadoras ni bolsas térmicas a bordo."
+    }
+  ],
+  "cabo-frio": [
+    {
+      "question": "¿Cuánto cuesta la excursión y el cruce a Ilha do Japonês?",
+      "answer": "El paseo cuesta desde R$ 260 por persona. El cruce opcional en barco taxi a Ilha do Japonês cuesta R$ 20 por persona, ida y vuelta. Si elegís cruzar, el total parte de R$ 280, sin otros gastos opcionales."
+    },
+    {
+      "question": "¿Qué está incluido en el precio?",
+      "answer": "Traslado de ida y vuelta, guía bilingüe y almuerzo buffet brasileño tipo tenedor libre con parrilla incluida."
+    },
+    {
+      "question": "¿Qué se paga aparte?",
+      "answer": "El cruce opcional en barco taxi, las bebidas y los postres del restaurante. Las compras que realices durante el tiempo libre en Shopping Park Lagos son por tu cuenta."
+    },
+    {
+      "question": "¿Es un paseo en barco o por tierra?",
+      "answer": "Es una excursión terrestre. El único tramo en barco es el cruce opcional en barco taxi a Ilha do Japonês."
+    },
+    {
+      "question": "¿Qué días se realiza y cuánto dura?",
+      "answer": "Los lunes, miércoles y viernes, aproximadamente de 08:00 a 18:00 h. La excursión dura unas 10 horas y el punto de recogida se coordina con la agencia."
+    },
+    {
+      "question": "¿Qué lugares visitamos y tengo que hacer la caminata?",
+      "answer": "El recorrido incluye Ilha do Japonês, Praia do Peró, Praia das Conchas y Shopping Park Lagos, con una parada para almorzar. La caminata en Peró es opcional."
+    },
+    {
+      "question": "¿Qué debo llevar?",
+      "answer": "Traje de baño, toalla, protector solar, gorra o sombrero. Si querés hacer la caminata en Peró, llevá zapatillas y repelente."
+    }
+  ],
+  "buzios": [
+    {
+      "question": "¿Cuánto cuesta el catamarán para adultos y niños?",
+      "answer": "Adultos: R$ 120. Niños de 6 a 10 años: R$ 60. Niños de 0 a 5 años: gratis."
+    },
+    {
+      "question": "¿A qué hora sale y cuánto dura?",
+      "answer": "El catamarán tiene salidas diarias a las 12:00 h y el paseo dura aproximadamente 3 horas. El embarque es en el muelle del centro de Búzios; coordiná el punto exacto con la agencia."
+    },
+    {
+      "question": "¿Qué incluye el paseo?",
+      "answer": "Navegación panorámica por 12 playas de Búzios, tres paradas de baño, guías en español, portugués e inglés, música, DJ y pista de baile a bordo."
+    },
+    {
+      "question": "¿Qué gastos son opcionales?",
+      "answer": "El snorkel y los consumos del bar son opcionales. Consultá sus precios y condiciones antes de embarcar."
+    },
+    {
+      "question": "¿Se puede nadar durante el recorrido?",
+      "answer": "Sí, el paseo contempla tres paradas de baño. También se puede hacer snorkel de forma opcional."
+    },
+    {
+      "question": "¿Es adecuado para ir en familia?",
+      "answer": "Sí, la experiencia está pensada para turistas individuales, grupos y familias. Los niños cuentan con las tarifas por edad indicadas anteriormente."
+    },
+    {
+      "question": "¿En qué idiomas hablan los guías?",
+      "answer": "Los guías hablan portugués, español e inglés."
+    }
+  ],
+  "rio-de-janeiro": [
+    {
+      "question": "¿Cuánto cuesta el City Tour de Río de Janeiro?",
+      "answer": "La tarifa se confirma al consultar con la agencia. La entrada al Cristo Redentor y el almuerzo buffet están incluidos; la entrada opcional al Maracanã cuesta R$ 75."
+    },
+    {
+      "question": "¿Qué está incluido en la excursión?",
+      "answer": "Transporte ejecutivo, guía bilingüe español y portugués, entrada al Cristo Redentor y almuerzo buffet variado."
+    },
+    {
+      "question": "¿La entrada al Cristo Redentor está incluida?",
+      "answer": "Sí. El acceso al Cristo Redentor forma parte del precio de la excursión."
+    },
+    {
+      "question": "¿Tengo que pagar la entrada al Maracanã?",
+      "answer": "No es obligatorio. El recorrido contempla fotos exteriores del estadio. Si querés ingresar, la entrada es opcional y cuesta R$ 75."
+    },
+    {
+      "question": "¿Qué otros gastos no están incluidos?",
+      "answer": "Las bebidas y los postres del almuerzo, además de la entrada opcional al Maracanã, se pagan por separado."
+    },
+    {
+      "question": "¿A qué hora comienza el paseo?",
+      "answer": "Es una excursión de día completo. La recogida en las posadas de Búzios comienza a las 07:00 h, empezando por João Fernandes. El horario exacto se coordina con la agencia."
+    },
+    {
+      "question": "¿Puedo terminar el tour en Río en lugar de volver a Búzios?",
+      "answer": "Sí. La modalidad OUT permite finalizar en un hotel en Copacabana o en el Aeropuerto Santos Dumont. Solicitá esta modalidad al consultar la reserva."
+    },
+    {
+      "question": "¿Los niños pagan entrada al tour?",
+      "answer": "Los niños de hasta 4 años viajan gratis presentando su documento. Para otras edades, consultá la tarifa con la agencia."
+    },
+    {
+      "question": "¿Qué datos necesito para reservar?",
+      "answer": "Para contratar este paseo se requiere el nombre completo y número de documento de todos los pasajeros. Coordiná la fecha, disponibilidad y condiciones de pago por WhatsApp con la agencia."
+    }
+  ]
+}

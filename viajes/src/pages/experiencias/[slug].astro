@@ -5,6 +5,7 @@ import ConsultDialog from '../../components/ConsultDialog.astro';
 import TourCard from '../../components/TourCard.astro';
 import tours from '../../data/tours.json';
 import photoData from '../../data/tour-photos.json';
+import faqData from '../../data/tour-faqs.json';
 import {asset,url} from '../../data/config';
 interface Photo {
   src: string; alt: string; width: number; height: number; title: string;
@@ -17,7 +18,7 @@ const photoSet=photoData.tours[tour.slug as keyof typeof photoData.tours];
 const photoAssets:Record<string,Photo>=photoData.assets;
 const gallery=photoSet.gallery.map(id=>photoAssets[id]);
 const itineraryPhotos=photoSet.itinerary.map(id=>photoAssets[id]);
-const credits=[...new Set([...photoSet.gallery,...photoSet.itinerary])].map(id=>photoAssets[id]);
+const faqs=faqData[tour.slug as keyof typeof faqData];
 ---
 <Base title={tour.title} description={tour.description} detail>
   <div class="shell">
@@ -72,14 +73,22 @@ const credits=[...new Set([...photoSet.gallery,...photoSet.itinerary])].map(id=>
         <section class="detail-section"><h2 class="detail-title">Antes de viajar</h2><ul class="mt-3 flex flex-col gap-2.5">{tour.before.map(text=><li class="flex gap-2.5 leading-[25px]"><span>·</span><span>{text}</span></li>)}</ul></section>
         <section class="detail-section"><h2 class="detail-title">Valoraciones</h2><p class="mt-3 leading-[25px] text-muted">{tour.ratingText}</p></section>
         <section class="detail-section"><h2 class="detail-title">Punto de encuentro</h2><p class="mt-3 leading-[25px]">{tour.meeting}</p></section>
-        <details class="mb-5 rounded-xl border border-line bg-white/70 px-4 py-3 text-sm text-muted shadow-card">
-          <summary class="cursor-pointer font-semibold text-deep">Créditos fotográficos</summary>
-          <p class="mt-3 text-xs leading-5">Se ha adaptado el formato, el tamaño y el recorte visual para la web. Las licencias corresponden a cada fotografía.</p>
-          <ul class="mt-2 space-y-2 text-xs leading-5">
-            {credits.map(photo=><li>{photo.source?<><a href={photo.source} target="_blank" rel="noopener noreferrer" class="font-medium text-deep underline underline-offset-2">{photo.title}</a> · {photo.author} · <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer" class="underline underline-offset-2">{photo.license}</a></>:photo.title}</li>)}
-          </ul>
-        </details>
+        <section id="preguntas-frecuentes" class="detail-section" aria-labelledby="faq-title">
+          <h2 id="faq-title" class="detail-title">Preguntas frecuentes</h2>
+          <div class="mt-4 flex flex-col gap-2.5 sm:gap-3">
+            {faqs.map(faq=><details data-faq name="tour-faq" class="group rounded-xl border border-line bg-white shadow-card open:border-[#a6bdb2]">
+              <summary class="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 rounded-xl px-4 py-3.5 text-[15px] font-semibold leading-[22px] text-deep hover:bg-[#f5f8f3] focus-visible:outline-offset-[-3px] sm:px-5 [&::-webkit-details-marker]:hidden">
+                <span>{faq.question}</span>
+                <span aria-hidden="true" class="grid size-8 shrink-0 place-items-center rounded-lg bg-mist group-open:bg-[#dce8df]">
+                  <span class="size-2.5 -translate-y-0.5 rotate-45 border-r-2 border-b-2 border-deep motion-safe:transition-transform group-open:translate-y-0.5 group-open:rotate-[225deg]"></span>
+                </span>
+              </summary>
+              <div class="mx-4 border-t border-line pt-3 pb-4 text-[15px] leading-6 text-ink sm:mx-5 sm:pb-5">{faq.answer}</div>
+            </details>)}
+          </div>
+        </section>
         <section class="detail-section"><h2 class="detail-title">Más experiencias</h2><div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">{other.map(t=><div class="min-w-0"><TourCard tour={t.card} compact/></div>)}</div></section>
+        <footer class="border-t border-line pt-4 text-right"><a href={url('licencias-fotograficas/')} class="inline-flex min-h-11 items-center text-xs text-muted underline-offset-4 hover:underline">Licencias de imágenes</a></footer>
       </div>
       <aside class="hidden lg:block">
         <div class="sticky top-[120px] flex flex-col gap-3.5 rounded-[18px] border border-line bg-linear-to-b from-white to-[#f8faf7] p-5 shadow-panel">
