@@ -333,10 +333,10 @@
       "Entrada al Maracanã: R$ 75",
       "Bebidas y postres"
     ],
-    "fees": null,
+    "fees": "Desde 8 años: R$ 400 · Niños de 5 a 7 años: R$ 200 · Niños de 0 a 4 años: gratis, con documento.",
     "before": [
       "Modalidad OUT: finalizar en hotel en Copacabana o Aeropuerto Santos Dumont.",
-      "Niños hasta 4 años gratis, con documento.",
+      "Niños de 0 a 4 años gratis, con documento; de 5 a 7 años pagan R$ 200.",
       "Para contratar, informar nombre completo y número de documento de todos los pasajeros."
     ],
     "ratingText": "Las opiniones reales se incorporarán cuando estén disponibles.",
@@ -352,8 +352,8 @@
       "included": "Cristo Redentor y almuerzo",
       "rating": "Opiniones por confirmar",
       "fromLabel": "Precio",
-      "price": "Consultar",
-      "unit": "Por persona",
+      "price": "R$ 400",
+      "unit": "Por persona (8+)",
       "cta": "Ver experiencia"
     }
   }
