@@ -4,10 +4,20 @@ import Icon from '../../components/Icon.astro';
 import ConsultDialog from '../../components/ConsultDialog.astro';
 import TourCard from '../../components/TourCard.astro';
 import tours from '../../data/tours.json';
-import {url} from '../../data/config';
+import photoData from '../../data/tour-photos.json';
+import {asset,url} from '../../data/config';
+interface Photo {
+  src: string; alt: string; width: number; height: number; title: string;
+  author?: string; source?: string; license?: string; licenseUrl?: string; note?: string;
+}
 export function getStaticPaths(){return tours.map(tour=>({params:{slug:tour.slug},props:{tour}}))}
 const {tour}=Astro.props;
 const other=tours.filter(t=>t.slug!==tour.slug);
+const photoSet=photoData.tours[tour.slug as keyof typeof photoData.tours];
+const photoAssets:Record<string,Photo>=photoData.assets;
+const gallery=photoSet.gallery.map(id=>photoAssets[id]);
+const itineraryPhotos=photoSet.itinerary.map(id=>photoAssets[id]);
+const credits=[...new Set([...photoSet.gallery,...photoSet.itinerary])].map(id=>photoAssets[id]);
 ---
 <Base title={tour.title} description={tour.description} detail>
   <div class="shell">
@@ -19,10 +29,18 @@ const other=tours.filter(t=>t.slug!==tour.slug);
     </header>
     <main class="grid grid-cols-1 gap-6 pb-32 pt-3 lg:grid-cols-[minmax(0,2.5fr)_minmax(280px,1fr)] lg:gap-8 lg:pb-12 lg:pt-5">
       <div class="min-w-0">
-        <section class="grid grid-cols-3 gap-2 lg:grid-cols-[1.8fr_1fr] lg:grid-rows-2 lg:gap-3" aria-label="Galería">
-          <div class="photo-pending col-span-3 h-[190px] sm:h-[240px] lg:col-span-1 lg:row-span-2 lg:h-[320px]"><span>FOTO PENDIENTE<br/>{tour.gallery[0]}</span></div>
-          <div class="photo-pending h-[64px] lg:hidden">Foto</div>
-          {tour.gallery.slice(1).map(name=><div class="photo-pending h-[64px] lg:h-auto"><span class="lg:hidden">Foto</span><span class="hidden lg:inline">FOTO PENDIENTE<br/>{name}</span></div>)}
+        <section class="grid grid-cols-3 gap-2 lg:h-[340px] lg:grid-cols-[1.8fr_1fr] lg:grid-rows-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-3" aria-label="Galería de fotos">
+          {gallery.map((photo,i)=>
+            <button type="button" data-photo data-src={asset(photo.src)} data-alt={photo.alt} data-note={photo.note||''} data-source={photo.source||''}
+              aria-label={'Ampliar foto: '+photo.alt}
+              class:list={['group relative block min-h-0 overflow-hidden rounded-xl border border-line bg-mist shadow-card focus-visible:z-10', i===0?'col-span-3 h-[215px] sm:h-[270px] lg:col-span-1 lg:row-span-2 lg:h-full':i===1?'h-[76px] sm:h-[100px] lg:hidden':'h-[76px] sm:h-[100px] lg:h-full']}>
+              <img src={asset(photo.src)} alt={photo.alt} width={photo.width} height={photo.height}
+                loading={i===0?'eager':'lazy'} fetchpriority={i===0?'high':'auto'} decoding="async"
+                class="h-full w-full object-cover motion-safe:transition-transform motion-safe:duration-300 group-hover:scale-[1.03]"/>
+              {i===0&&<span aria-hidden="true" class="absolute bottom-3 right-3 rounded-lg bg-deep/90 px-3 py-1.5 text-xs font-semibold text-white shadow-card">Ampliar foto</span>}
+              {i>0&&photo.note&&<span aria-hidden="true" class="absolute bottom-1 right-1 rounded bg-deep/90 px-1.5 py-0.5 text-[10px] text-white lg:bottom-2 lg:right-2">Referencia</span>}
+            </button>
+          )}
         </section>
         <section class="mt-5 flex flex-col gap-2.5 lg:mt-6">
           <p class="text-[14px] leading-[21px] font-semibold text-muted">{tour.destination}</p>
@@ -36,7 +54,15 @@ const other=tours.filter(t=>t.slug!==tour.slug);
         <section class="detail-section">
           <h2 class="detail-title">Lo que vas a vivir</h2>
           <ol class="mt-4 flex flex-col gap-3">
-            {tour.itinerary.map(stop=><li class="flex gap-3 rounded-xl border border-line bg-white p-3 shadow-card"><div class="photo-pending w-[76px] h-[76px] shrink-0 lg:w-[94px] lg:h-[84px]">Foto</div><div class="min-w-0"><h3 class="font-semibold text-deep leading-[21px]">{stop.title}</h3><p class="mt-1 text-[15px] leading-6 text-ink">{stop.description}</p></div></li>)}
+            {tour.itinerary.map((stop,i)=>{
+              const photo=itineraryPhotos[i];
+              return <li class="flex items-start gap-3 rounded-xl border border-line bg-white p-3 shadow-card sm:gap-4">
+                <button type="button" data-photo data-src={asset(photo.src)} data-alt={photo.alt} data-note={photo.note||''} data-source={photo.source||''} aria-label={'Ampliar foto: '+photo.alt} class="group relative h-[85px] w-[85px] shrink-0 overflow-hidden rounded-lg border border-line bg-mist shadow-card sm:h-[96px] sm:w-[128px] lg:h-[100px] lg:w-[138px]">
+                  <img src={asset(photo.src)} alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" decoding="async" class="h-full w-full object-cover motion-safe:transition-transform motion-safe:duration-300 group-hover:scale-[1.06]"/>
+                </button>
+                <div class="min-w-0"><h3 class="font-semibold text-deep leading-[21px]">{stop.title}</h3><p class="mt-1 text-[15px] leading-6 text-ink">{stop.description}</p>{photo.note&&<p class="mt-1.5 text-xs leading-[18px] text-muted">{photo.note}</p>}</div>
+              </li>;
+            })}
           </ol>
         </section>
         <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -46,7 +72,14 @@ const other=tours.filter(t=>t.slug!==tour.slug);
         {tour.fees && <section class="mb-6 rounded-2xl border border-line bg-[#e8eddf] p-4 shadow-card"><h2 class="font-heading font-semibold text-[23px] leading-[29px] text-deep">Tarifas y tasas</h2><p class="mt-2 leading-[25px]">{tour.fees}</p></section>}
         <section class="detail-section"><h2 class="detail-title">Antes de viajar</h2><ul class="mt-3 flex flex-col gap-2.5">{tour.before.map(text=><li class="flex gap-2.5 leading-[25px]"><span>·</span><span>{text}</span></li>)}</ul></section>
         <section class="detail-section"><h2 class="detail-title">Valoraciones</h2><p class="mt-3 leading-[25px] text-muted">{tour.ratingText}</p></section>
-        <section class="detail-section"><h2 class="detail-title">Punto de encuentro</h2><p class="mt-3 leading-[25px]">{tour.meeting}</p><div class="photo-pending mt-6 h-[168px]"><span>MAPA PENDIENTE<br/>{tour.mapLocation}</span></div></section>
+        <section class="detail-section"><h2 class="detail-title">Punto de encuentro</h2><p class="mt-3 leading-[25px]">{tour.meeting}</p></section>
+        <details class="mb-5 rounded-xl border border-line bg-white/70 px-4 py-3 text-sm text-muted shadow-card">
+          <summary class="cursor-pointer font-semibold text-deep">Créditos fotográficos</summary>
+          <p class="mt-3 text-xs leading-5">Fotografías de referencia de los destinos. Se ha adaptado el formato, el tamaño y el recorte visual para la web. Las licencias corresponden a cada fotografía.</p>
+          <ul class="mt-2 space-y-2 text-xs leading-5">
+            {credits.map(photo=><li>{photo.source?<><a href={photo.source} target="_blank" rel="noopener noreferrer" class="font-medium text-deep underline underline-offset-2">{photo.title}</a> · {photo.author} · <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer" class="underline underline-offset-2">{photo.license}</a></>:photo.title}</li>)}
+          </ul>
+        </details>
         <section class="detail-section"><h2 class="detail-title">Más experiencias</h2><div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">{other.map(t=><div class="min-w-0"><TourCard tour={t.card} compact/></div>)}</div></section>
       </div>
       <aside class="hidden lg:block">
@@ -67,8 +100,37 @@ const other=tours.filter(t=>t.slug!==tour.slug);
     </div>
   </div>
   <ConsultDialog title={tour.title}/>
+  <dialog id="photo-viewer" aria-labelledby="photo-caption" class="m-auto max-h-[90dvh] w-[calc(100%-24px)] max-w-[960px] overflow-y-auto rounded-2xl border border-line bg-white p-3 text-ink shadow-panel backdrop:bg-black/75 sm:p-4">
+    <div class="flex items-center justify-end pb-2">
+      <form method="dialog"><button class="btn-secondary min-h-10 px-3 py-1.5" autofocus>Cerrar <span aria-hidden="true" class="text-xl leading-none">×</span></button></form>
+    </div>
+    <img id="photo-full" alt="" class="mx-auto max-h-[65dvh] w-full rounded-xl bg-mist object-contain"/>
+    <div class="px-1 pt-3 pb-1">
+      <p id="photo-caption" class="text-sm font-semibold text-deep"></p>
+      <p id="photo-note" class="mt-1 text-xs leading-5 text-muted" hidden></p>
+      <a id="photo-source" class="mt-2 inline-block text-xs text-deep underline underline-offset-2" target="_blank" rel="noopener noreferrer" hidden>Ver fotografía original y licencia</a>
+    </div>
+  </dialog>
 </Base>
 <script>
+  const viewer=document.querySelector<HTMLDialogElement>('#photo-viewer');
+  const full=document.querySelector<HTMLImageElement>('#photo-full');
+  const caption=document.querySelector<HTMLElement>('#photo-caption');
+  const note=document.querySelector<HTMLElement>('#photo-note');
+  const source=document.querySelector<HTMLAnchorElement>('#photo-source');
+  if(viewer&&full&&caption&&note&&source){
+    document.querySelectorAll<HTMLButtonElement>('[data-photo]').forEach(button=>button.addEventListener('click',()=>{
+      full.src=button.dataset.src||'';
+      full.alt=button.dataset.alt||'';
+      caption.textContent=full.alt;
+      note.textContent=button.dataset.note||'';
+      note.hidden=!note.textContent;
+      source.href=button.dataset.source||'#';
+      source.hidden=!button.dataset.source;
+      viewer.showModal();
+    }));
+    viewer.addEventListener('click',event=>{if(event.target===viewer)viewer.close()});
+  }
   const from=new URLSearchParams(location.search).get('from');
   const back=document.querySelector<HTMLAnchorElement>('[data-back]');
   if(back && (from==='pt'||from==='en'))back.href=back.href.replace(/\/$/,'')+'/'+from+'/';

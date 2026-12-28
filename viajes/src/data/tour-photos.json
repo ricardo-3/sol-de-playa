@@ -1,0 +1,359 @@
+{
+  "assets": {
+    "arraial-aerial": {
+      "src": "experiencias/arraial-aerial.webp",
+      "alt": "Vista panorámica de las aguas turquesa de Arraial do Cabo y Praia do Farol",
+      "width": 1200,
+      "height": 900,
+      "title": "Azul Caribenho.jpg",
+      "author": "Juh oliveira87",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Azul_Caribenho.jpg"
+    },
+    "pickup-buzios": {
+      "src": "experiencias/pickup-buzios.webp",
+      "alt": "Paseo costero de Orla Bardot en Búzios",
+      "width": 800,
+      "height": 600,
+      "title": "Buzios-OrlaBardot1.jpg",
+      "author": "Fulviusbsas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buzios-OrlaBardot1.jpg",
+      "note": "Vista de Búzios; el punto de recogida se coordina con la agencia."
+    },
+    "farol": {
+      "src": "experiencias/farol.webp",
+      "alt": "Playa de Ilha do Farol con arena blanca y agua cristalina",
+      "width": 800,
+      "height": 600,
+      "title": "Ilha do Farol - Arraial do Cabo.JPG",
+      "author": "Juh oliveira87",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ilha_do_Farol_-_Arraial_do_Cabo.JPG"
+    },
+    "forno": {
+      "src": "experiencias/forno.webp",
+      "alt": "Praia do Forno en Arraial do Cabo, rodeada de vegetación",
+      "width": 960,
+      "height": 637,
+      "title": "Praia do Forno - Arraial.jpg",
+      "author": "Leonardo Shinagawa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Praia_do_Forno_-_Arraial.jpg"
+    },
+    "atalaia": {
+      "src": "experiencias/atalaia.webp",
+      "alt": "Vista de Prainhas do Pontal do Atalaia entre el mar turquesa y los cactus",
+      "width": 750,
+      "height": 1000,
+      "title": "Pontal do Atalaia, Arraial do Cabo - Rio de Janeiro.jpg",
+      "author": "Gabriel Abreu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pontal_do_Atalaia,_Arraial_do_Cabo_-_Rio_de_Janeiro.jpg"
+    },
+    "gruta": {
+      "src": "experiencias/gruta.webp",
+      "alt": "Entrada rocosa de la Gruta Azul en Ilha do Cabo Frio",
+      "width": 800,
+      "height": 533,
+      "title": "Entrance to Gruta Azul on Ilha do Cabo Frio, Arraial do Cabo, Brazil.jpg",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Gruta_Azul_on_Ilha_do_Cabo_Frio,_Arraial_do_Cabo,_Brazil.jpg"
+    },
+    "foguete-reference": {
+      "src": "experiencias/foguete-reference.webp",
+      "alt": "Arena blanca de Praia das Dunas, Cabo Frio",
+      "width": 800,
+      "height": 606,
+      "title": "Vista da Praia das Dunas, Cabo Frio em 2015.jpg",
+      "author": "Arielom10",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vista_da_Praia_das_Dunas,_Cabo_Frio_em_2015.jpg",
+      "note": "Praia das Dunas, imagen de referencia de la costa de Cabo Frio; foto específica de Praia do Foguete pendiente."
+    },
+    "japones": {
+      "src": "experiencias/japones.webp",
+      "alt": "Vista de Ilha do Japonês, Cabo Frio, desde lo alto",
+      "width": 960,
+      "height": 410,
+      "title": "Ilha do Japonês em Cabo Frio, Região dos lagos-RJ.JPG",
+      "author": "Eduardo Cerqueira dos Santos",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ilha_do_Japon%C3%AAs_em_Cabo_Frio,_Regi%C3%A3o_dos_lagos-RJ.JPG"
+    },
+    "japones-water": {
+      "src": "experiencias/japones-water.webp",
+      "alt": "Vista de Ilha do Japonês desde el agua",
+      "width": 800,
+      "height": 449,
+      "title": "Ilha do Japonês II - Cabo Frio - panoramio.jpg",
+      "author": "Rodrigo Gadelha",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ilha_do_Japon%C3%AAs_II_-_Cabo_Frio_-_panoramio.jpg"
+    },
+    "pero": {
+      "src": "experiencias/pero.webp",
+      "alt": "Arena y orilla de Praia do Peró",
+      "width": 800,
+      "height": 475,
+      "title": "Praia do Peró, no Parque Estadual da costa do Sol em Cabo Frio-RJ.JPG",
+      "author": "Eduardo Cerqueira dos Santos",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Praia_do_Per%C3%B3,_no_Parque_Estadual_da_costa_do_Sol_em_Cabo_Frio-RJ.JPG"
+    },
+    "conchas": {
+      "src": "experiencias/conchas.webp",
+      "alt": "Vista panorámica de la bahía de Praia das Conchas",
+      "width": 960,
+      "height": 720,
+      "title": "Praia das Conchas - Cabo Frio 01.jpg",
+      "author": "Hudsonbrandao",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Praia_das_Conchas_-_Cabo_Frio_01.jpg"
+    },
+    "lunch-arraial": {
+      "src": "experiencias/lunch-arraial.webp",
+      "alt": "Plato típico de comida brasileña",
+      "width": 612,
+      "height": 612,
+      "title": "Brazilian lunch, 2012.jpg",
+      "author": "Sebástian Freire",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Brazilian_lunch,_2012.jpg",
+      "note": "Imagen ilustrativa del almuerzo; no corresponde al restaurante contratado."
+    },
+    "lunch-cabo": {
+      "src": "experiencias/lunch-cabo.webp",
+      "alt": "Platos de comida brasileña y churrasco",
+      "width": 800,
+      "height": 600,
+      "title": "Food plates, Mania de Churrasco.jpg",
+      "author": "Tet",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Food_plates,_Mania_de_Churrasco.jpg",
+      "note": "Imagen ilustrativa del almuerzo; no corresponde al restaurante contratado."
+    },
+    "shopping": {
+      "src": "experiencias/shopping.webp",
+      "alt": "Vista exterior de Shopping Park Lagos desde la laguna",
+      "width": 800,
+      "height": 598,
+      "title": "Shopping Park Lagos - panoramio.jpg",
+      "author": "Newton paz peres",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shopping_Park_Lagos_-_panoramio.jpg"
+    },
+    "pier": {
+      "src": "experiencias/pier.webp",
+      "alt": "Paseo de Orla Bardot frente a la playa de Armação",
+      "width": 800,
+      "height": 600,
+      "title": "Buzios-OrlaBardot2.jpg",
+      "author": "Fulviusbsas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buzios-OrlaBardot2.jpg",
+      "note": "Vista de la zona costera; embarque a confirmar con el operador."
+    },
+    "buzios-coast": {
+      "src": "experiencias/buzios-coast.webp",
+      "alt": "Vista desde lo alto de Praia João Fernandes en Búzios",
+      "width": 1000,
+      "height": 666,
+      "title": "Praia de João Fernandes 03.jpg",
+      "author": "Halley Pacheco de Oliveira",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Praia_de_Jo%C3%A3o_Fernandes_03.jpg"
+    },
+    "buzios-swim": {
+      "src": "experiencias/buzios-swim.webp",
+      "alt": "Aguas claras de Praia da Azeda en Búzios",
+      "width": 1000,
+      "height": 666,
+      "title": "Praia da Azeda 03.jpg",
+      "author": "Halley Pacheco de Oliveira",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Praia_da_Azeda_03.jpg",
+      "note": "Praia da Azeda, referencia de la costa; paradas según el operador."
+    },
+    "buzios-onboard": {
+      "src": "experiencias/buzios-onboard.webp",
+      "alt": "Costa rocosa y embarcación a lo lejos en Praia da Azeda",
+      "width": 1000,
+      "height": 666,
+      "title": "Praia da Azeda 01.jpg",
+      "author": "Halley Pacheco de Oliveira",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Praia_da_Azeda_01.jpg",
+      "note": "Vista de la costa de Búzios; foto del interior de la embarcación pendiente."
+    },
+    "bridge": {
+      "src": "experiencias/bridge.webp",
+      "alt": "Puente Río–Niterói sobre la bahía de Guanabara",
+      "width": 960,
+      "height": 640,
+      "title": "Ponte Rio Niterói 1 by Diego Baravelli.jpg",
+      "author": "Diego Baravelli",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ponte_Rio_Niter%C3%B3i_1_by_Diego_Baravelli.jpg"
+    },
+    "maracana": {
+      "src": "experiencias/maracana.webp",
+      "alt": "Vista aérea del estadio Maracanã",
+      "width": 800,
+      "height": 616,
+      "title": "Estádio Maracanã 1.jpg",
+      "author": "Diego Baravelli",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Maracan%C3%A3_1.jpg"
+    },
+    "selaron": {
+      "src": "experiencias/selaron.webp",
+      "alt": "Escalera de Selarón con mosaicos de colores",
+      "width": 960,
+      "height": 641,
+      "title": "Colorful Selaron Stairs 3.jpg",
+      "author": "Donatas Dabravolskas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Colorful_Selaron_Stairs_3.jpg"
+    },
+    "lapa": {
+      "src": "experiencias/lapa.webp",
+      "alt": "Tranvía amarillo pasando sobre los Arcos da Lapa",
+      "width": 1000,
+      "height": 750,
+      "title": "Arcos da Lapa (3029291272).jpg",
+      "author": "Rodrigo Soldon from Rio de Janeiro, Brazil",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Arcos_da_Lapa_(3029291272).jpg"
+    },
+    "christ": {
+      "src": "experiencias/christ.webp",
+      "alt": "Cristo Redentor con vistas de Río de Janeiro",
+      "width": 1200,
+      "height": 666,
+      "title": "Vista para o Cristo Redentor.jpg",
+      "author": "Ricardo Cohen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vista_para_o_Cristo_Redentor.jpg"
+    },
+    "copacabana": {
+      "src": "experiencias/copacabana.webp",
+      "alt": "Vista aérea de la playa de Copacabana y la ciudad",
+      "width": 536,
+      "height": 800,
+      "title": "Aerial view of Copacabana beach.jpg",
+      "author": "Gustavo Facci from Argentina",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Copacabana_beach.jpg"
+    },
+    "estacio": {
+      "src": "experiencias/estacio.webp",
+      "alt": "Monumento Estácio de Sá, obelisco de piedra junto a la bahía",
+      "width": 600,
+      "height": 800,
+      "title": "Monumento estacio sa rio.jpg",
+      "author": "Halley Pacheco de Oliveira",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Monumento_estacio_sa_rio.jpg"
+    },
+    "boat": {
+      "src": "experiencias/liberta.webp",
+      "alt": "Catamarán frente a la costa, imagen de portada de la experiencia",
+      "width": 960,
+      "height": 1200,
+      "note": "Imagen de portada aportada en el diseño.",
+      "title": "Catamarán Liberta · imagen de portada del diseño"
+    }
+  },
+  "tours": {
+    "arraial-do-cabo": {
+      "gallery": [
+        "arraial-aerial",
+        "pickup-buzios",
+        "forno",
+        "atalaia"
+      ],
+      "itinerary": [
+        "pickup-buzios",
+        "farol",
+        "forno",
+        "atalaia",
+        "gruta",
+        "lunch-arraial",
+        "foguete-reference"
+      ]
+    },
+    "cabo-frio": {
+      "gallery": [
+        "japones",
+        "japones-water",
+        "conchas",
+        "lunch-cabo"
+      ],
+      "itinerary": [
+        "japones-water",
+        "pero",
+        "conchas",
+        "lunch-cabo",
+        "shopping"
+      ]
+    },
+    "buzios": {
+      "gallery": [
+        "boat",
+        "pier",
+        "buzios-swim",
+        "buzios-onboard"
+      ],
+      "itinerary": [
+        "pier",
+        "buzios-coast",
+        "buzios-swim",
+        "buzios-onboard"
+      ]
+    },
+    "rio-de-janeiro": {
+      "gallery": [
+        "christ",
+        "bridge",
+        "selaron",
+        "lapa"
+      ],
+      "itinerary": [
+        "bridge",
+        "maracana",
+        "selaron",
+        "lapa",
+        "christ",
+        "copacabana",
+        "estacio"
+      ]
+    }
+  }
+}
