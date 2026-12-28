@@ -264,7 +264,7 @@
     "slug": "rio-de-janeiro",
     "gallery": [
       "Cristo Redentor · Río de Janeiro",
-      "Catedral Metropolitana y Escalera de Selarón",
+      "Escalera de Selarón",
       "Arcos da Lapa y Santa Teresa"
     ],
     "destination": "Río de Janeiro · City Tour · Full Day",
@@ -299,8 +299,12 @@
         "description": "Fotos exteriores del estadio; entrada opcional."
       },
       {
-        "title": "Catedral Metropolitana y Escalera de Selarón",
-        "description": "Visita al centro y almuerzo buffet."
+        "title": "Catedral Metropolitana",
+        "description": "Visita a la icónica catedral de arquitectura cónica, en el centro de Río de Janeiro."
+      },
+      {
+        "title": "Escalera de Selarón",
+        "description": "Recorrido por la famosa escalera de mosaicos de colores. Almuerzo buffet durante la visita al centro."
       },
       {
         "title": "Arcos da Lapa y Santa Teresa",

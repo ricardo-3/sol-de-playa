@@ -289,6 +289,17 @@
       "height": 1200,
       "note": "Imagen de portada aportada en el diseño.",
       "title": "Catamarán Liberta · imagen de portada del diseño"
+    },
+    "catedral": {
+      "src": "experiencias/catedral.webp",
+      "alt": "Exterior de la Catedral Metropolitana de San Sebastián, Río de Janeiro",
+      "width": 960,
+      "height": 686,
+      "title": "Catedral-Metropolitana RioDeJaneiro.jpg",
+      "author": "Acediscovery",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Catedral-Metropolitana_RioDeJaneiro.jpg"
     }
   },
   "tours": {
@@ -348,6 +359,7 @@
       "itinerary": [
         "bridge",
         "maracana",
+        "catedral",
         "selaron",
         "lapa",
         "christ",
