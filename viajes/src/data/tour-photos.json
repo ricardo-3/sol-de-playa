@@ -137,15 +137,10 @@
     },
     "lunch-cabo": {
       "src": "experiencias/lunch-cabo.webp",
-      "alt": "Platos de comida brasileña y churrasco",
-      "width": 800,
-      "height": 600,
-      "title": "Food plates, Mania de Churrasco.jpg",
-      "author": "Tet",
-      "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source": "https://commons.wikimedia.org/wiki/File:Food_plates,_Mania_de_Churrasco.jpg",
-      "note": "Imagen ilustrativa del almuerzo; no corresponde al restaurante contratado."
+      "alt": "Buffet brasileño tipo tenedor libre, con una variedad de platos calientes",
+      "width": 470,
+      "height": 574,
+      "title": "Buffet brasileño · fotografía aportada por la agencia"
     },
     "shopping": {
       "src": "experiencias/shopping.webp",
@@ -300,6 +295,13 @@
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Catedral-Metropolitana_RioDeJaneiro.jpg"
+    },
+    "cabo-cover": {
+      "src": "experiencias/cabo-cover.webp",
+      "alt": "Vista panorámica de playa de aguas turquesa en la portada de Cabo Frio",
+      "width": 960,
+      "height": 1200,
+      "title": "Imagen de portada de Cabo Frio aportada en el diseño"
     }
   },
   "tours": {
@@ -322,7 +324,7 @@
     },
     "cabo-frio": {
       "gallery": [
-        "japones",
+        "cabo-cover",
         "japones-water",
         "conchas",
         "lunch-cabo"
