@@ -1,0 +1,23 @@
+---
+import { whatsappUrl } from '../data/config';
+const {title, lang='es'}=Astro.props;
+const labels = {
+  es:{heading:title?'CONSULTAR EXPERIENCIA':'¿CÓMO TE AYUDAMOS?',message:title?`Hola, me interesa ${title}. ¿Me pueden informar disponibilidad y precio?`:'Hola, me gustaría recibir información sobre las excursiones disponibles.',note:'Se abrirá WhatsApp con este mensaje. Podés editarlo antes de enviarlo.',close:'Cerrar',open:'Abrir WhatsApp'},
+  pt:{heading:'COMO PODEMOS AJUDAR?',message:'Olá, gostaria de receber informações sobre os passeios disponíveis.',note:'O WhatsApp será aberto com esta mensagem. Você pode editá-la antes de enviar.',close:'Fechar',open:'Abrir WhatsApp'},
+  en:{heading:'HOW CAN WE HELP?',message:'Hello, I would like information about available tours.',note:'WhatsApp will open with this message. You can edit it before sending.',close:'Close',open:'Open WhatsApp'}
+}[lang as 'es'|'pt'|'en'];
+---
+<dialog id="consult" aria-labelledby="consult-title" class="m-auto w-[calc(100%-32px)] max-w-[350px] rounded-[20px] border border-line bg-cream p-5 text-ink shadow-panel backdrop:bg-deep/45">
+  <div class="flex flex-col gap-3.5">
+    <h2 id="consult-title" class="font-display text-[26px] leading-8 text-deep">{labels.heading}</h2>
+    <p class="font-detail text-base leading-[25px]">{labels.message}</p>
+    <p class="font-detail text-sm leading-[21px] text-muted">{labels.note}</p>
+    <a href={whatsappUrl(labels.message)} target="_blank" rel="noopener noreferrer" class="btn-primary">{labels.open}</a>
+    <form method="dialog"><button class="btn-secondary w-full">{labels.close}</button></form>
+  </div>
+</dialog>
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('#consult');
+  document.querySelectorAll('[data-consult]').forEach(el => el.addEventListener('click', () => dialog?.showModal()));
+  dialog?.addEventListener('click', e => {if(e.target === dialog) dialog.close()});
+</script>

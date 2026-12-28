@@ -1,0 +1,42 @@
+@import url('@fontsource-variable/dm-sans');
+@import url('@fontsource-variable/manrope');
+@import url('@fontsource-variable/open-sans');
+@import url('@fontsource/anton');
+@import "tailwindcss";
+
+@theme {
+  --color-deep: #204a46;
+  --color-ink: #243632;
+  --color-muted: #526862;
+  --color-cream: #f8f8f1;
+  --color-line: #dce5dd;
+  --color-mist: #e6ebe5;
+  --font-sans: "DM Sans Variable", sans-serif;
+  --font-heading: "Manrope Variable", sans-serif;
+  --font-detail: "Open Sans Variable", sans-serif;
+  --font-display: Anton, sans-serif;
+  --shadow-panel: 0 1px 2px #1639320a, 0 3px 9px #1639320d, 0 10px 32px #16393217;
+  --shadow-card: 0 2px 4px #16393208, 0 6px 12px #1639320d;
+  --shadow-button: inset 0 1px 1px #ffffff38, inset 0 -1px 2px #204a462b, 0 2px 4px #173c3821, 0 5px 10px #173c380e;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply m-0 bg-[#f4f4f4] text-ink font-sans antialiased lg:bg-white; }
+  a, button { -webkit-tap-highlight-color: transparent; }
+  button { @apply cursor-pointer; }
+  :focus-visible { outline: 3px solid #aa822a; outline-offset: 3px; }
+  [hidden] { display: none !important; }
+}
+@layer components {
+  .shell { @apply mx-auto w-full max-w-[1536px] px-4 lg:px-[50px]; }
+  .btn, .btn-primary, .btn-secondary { @apply inline-flex min-h-11 justify-center items-center gap-2 rounded-xl px-3.5 py-2.5 text-sm font-semibold leading-5 transition-colors text-center; }
+  .btn-primary { @apply bg-linear-to-b from-[#32635d] to-deep border border-deep text-white shadow-button hover:brightness-110; }
+  .btn-secondary { @apply border border-line bg-white text-deep shadow-card hover:bg-cream; }
+  .section-heading { @apply font-heading text-[29px] leading-[36px] font-semibold tracking-[-.7px] text-deep lg:text-[43px] lg:leading-[52px] lg:tracking-[-1.15px]; }
+  .section-description { @apply mt-1 text-[15px] leading-[22px] font-medium text-muted lg:text-[17px] lg:leading-[26px] lg:font-normal; }
+  .photo-pending { @apply bg-linear-to-br from-[#edf2ec] to-[#dce5df] rounded-xl grid place-items-center text-center text-[14px] leading-5 text-[#395f64] px-3; }
+  .detail-section { @apply border-t border-line py-6 lg:py-8; }
+  .detail-title { @apply text-[26px] leading-8 font-display text-deep lg:font-detail lg:font-semibold lg:normal-case lg:text-[23px]; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

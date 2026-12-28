@@ -1,0 +1,10 @@
+---
+import {asset} from '../data/config';
+const {name, class: extra = ''} = Astro.props;
+const icons: Record<string,string> = {
+  arrow:'691595d5a96e481f.svg', whiteArrow:'544687e6c01e4c95.svg', back:'1546b21b748b6bdc.svg',
+  clock:'f23bd50edb3461c8.svg', check:'195204be59a059b1.svg', star:'0675220ef8ee5e41.svg',
+  instagram:'0a9fccb88489fe7b.svg', tiktok:'13657d13866ed135.svg',
+};
+---
+<img src={asset(icons[name])} alt="" aria-hidden="true" class:list={['shrink-0 block',extra]}/>

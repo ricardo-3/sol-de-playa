@@ -1,0 +1,407 @@
+{
+  "es": {
+    "brand": "Sol de Viajes",
+    "eyebrow": "ARRAIAL DO CABO",
+    "heroTitle": "Descubre el Caribe brasileño",
+    "heroLines": [
+      "Descubre el",
+      "Caribe",
+      "brasileño"
+    ],
+    "heroDescription": "Aguas cristalinas, playas de arena blanca y una navegación inolvidable. Incluye traslado y almuerzo buffet.",
+    "explore": "Explorar experiencia",
+    "destinations": [
+      "Cabo Frio",
+      "Río de Janeiro"
+    ],
+    "catalogTitle": "Elegí tu experiencia",
+    "catalogDescription": "Del mar a la ciudad: cuatro formas de descubrir la región.",
+    "filters": [
+      "Todas",
+      "Arraial",
+      "Cabo Frio",
+      "Búzios",
+      "Río de Janeiro"
+    ],
+    "cards": [
+      {
+        "slug": "arraial-do-cabo",
+        "image": "316102b968c80415.png",
+        "destination": "Arraial do Cabo · Full Day",
+        "title": "Descubre el Caribe brasileño",
+        "essentials": "4 h de navegación · Guías autorizados",
+        "included": "Barco, traslado y almuerzo",
+        "rating": "Opiniones por confirmar",
+        "fromLabel": "Desde",
+        "price": "R$ 240",
+        "unit": "Por persona + tasas",
+        "cta": "Ver experiencia"
+      },
+      {
+        "slug": "cabo-frio",
+        "image": "b293570607a70314.png",
+        "destination": "Cabo Frio · Full Day terrestre",
+        "title": "Playas de Cabo Frio",
+        "essentials": "10 h aprox. · Guía bilingüe",
+        "included": "Traslado y almuerzo buffet",
+        "rating": "Opiniones por confirmar",
+        "fromLabel": "Desde",
+        "price": "R$ 260",
+        "unit": "Por persona",
+        "cta": "Ver experiencia"
+      },
+      {
+        "slug": "buzios",
+        "image": "e6d51a663c8d8cc9.png",
+        "destination": "Búzios · Paseo marítimo",
+        "title": "Catamarán Liberta",
+        "essentials": "3 h aprox. · Guías trilingües",
+        "included": "12 playas y 3 paradas",
+        "rating": "Opiniones por confirmar",
+        "fromLabel": "Desde",
+        "price": "R$ 120",
+        "unit": "Por adulto",
+        "cta": "Ver experiencia"
+      },
+      {
+        "slug": "rio-de-janeiro",
+        "image": "c54d24ff59f195bd.png",
+        "destination": "Río de Janeiro · City Tour · Full Day",
+        "title": "Descubre Río de Janeiro",
+        "essentials": "Día completo · Guía bilingüe",
+        "included": "Cristo Redentor y almuerzo",
+        "rating": "Opiniones por confirmar",
+        "fromLabel": "Precio",
+        "price": "Consultar",
+        "unit": "Por persona",
+        "cta": "Ver experiencia"
+      }
+    ],
+    "mapTitle": "Explorá Búzios",
+    "mapSubtitle": "Ubicá las playas y los puntos de interés de la península.",
+    "mapEyebrow": "ARMAÇÃO DOS BÚZIOS",
+    "mapPanelTitle": "Playas y puntos de interés",
+    "mapDescription": "Recorré el mapa para orientarte antes de tu paseo.",
+    "mapHighlights": "Algunos puntos del mapa",
+    "points": [
+      {
+        "letter": "A",
+        "name": "Estátua Brigitte Bardot"
+      },
+      {
+        "letter": "B",
+        "name": "Praia da Ferradura"
+      },
+      {
+        "letter": "D",
+        "name": "Praia Azedinha"
+      },
+      {
+        "letter": "E",
+        "name": "Praia do Forno"
+      },
+      {
+        "letter": "G",
+        "name": "Praia dos Ossos"
+      },
+      {
+        "letter": "K",
+        "name": "Praia João Fernandinho"
+      }
+    ],
+    "mapCTA": "Abrir en Google Maps",
+    "mapCredit": "Mapa: Tripomatic (CC BY 4.0) · Datos © OpenStreetMap contributors (ODbL)",
+    "adLabel": "PUBLICIDAD · EJEMPLO DE ALIANZA",
+    "adTitle": "Sabores frente al mar",
+    "adDiscount": "10% de descuento",
+    "adDescription": "Restaurante de ejemplo en Búzios. Un beneficio para viajeros de Sol de Viajes.",
+    "adCTA": "Consultar descuento por WhatsApp",
+    "adNote": "Oferta ilustrativa. Condiciones a confirmar.",
+    "footerName": "Sol Loiello",
+    "footerRole": "Agente de viajes y curadora de experiencias turísticas",
+    "footerBio": "Con más de 15 años de experiencia en turismo, diseño viajes y selecciono cada experiencia para que descubras Brasil de una manera auténtica, cercana y memorable.",
+    "footerCTA": "Consultar por WhatsApp",
+    "instagram": [
+      "Instagram",
+      "Fotos y novedades"
+    ],
+    "tiktok": [
+      "TikTok",
+      "Videos y recorridos"
+    ],
+    "compare": [
+      "ComparaPIX",
+      "Convertí reales a pesos argentinos"
+    ]
+  },
+  "pt": {
+    "brand": "Sol de Viajes",
+    "eyebrow": "ARRAIAL DO CABO",
+    "heroTitle": "Descubra o Caribe brasileiro",
+    "heroLines": [
+      "Descubra o",
+      "Caribe",
+      "brasileiro"
+    ],
+    "heroDescription": "Águas cristalinas, praias de areia branca e um passeio inesquecível. Inclui traslado e almoço buffet.",
+    "explore": "Explorar experiência",
+    "destinations": [
+      "Cabo Frio",
+      "Rio de Janeiro"
+    ],
+    "catalogTitle": "Escolha sua experiência",
+    "catalogDescription": "Do mar à cidade: quatro formas de descobrir a região.",
+    "filters": [
+      "Todas",
+      "Arraial",
+      "Cabo Frio",
+      "Búzios",
+      "Rio de Janeiro"
+    ],
+    "cards": [
+      {
+        "slug": "arraial-do-cabo",
+        "image": "316102b968c80415.png",
+        "destination": "Arraial do Cabo · Dia inteiro",
+        "title": "Descubra o Caribe brasileiro",
+        "essentials": "4 h de navegação · Guias autorizados",
+        "included": "Barco, traslado e almoço",
+        "rating": "Avaliações a confirmar",
+        "fromLabel": "A partir de",
+        "price": "R$ 240",
+        "unit": "Por pessoa + taxas",
+        "cta": "Ver experiência"
+      },
+      {
+        "slug": "cabo-frio",
+        "image": "b293570607a70314.png",
+        "destination": "Cabo Frio · Passeio terrestre",
+        "title": "Praias de Cabo Frio",
+        "essentials": "10 h aprox. · Guia bilíngue",
+        "included": "Traslado e almoço buffet",
+        "rating": "Avaliações a confirmar",
+        "fromLabel": "A partir de",
+        "price": "R$ 260",
+        "unit": "Por pessoa",
+        "cta": "Ver experiência"
+      },
+      {
+        "slug": "buzios",
+        "image": "e6d51a663c8d8cc9.png",
+        "destination": "Búzios · Passeio marítimo",
+        "title": "Catamarã Liberta",
+        "essentials": "3 h aprox. · Guias trilíngues",
+        "included": "12 praias e 3 paradas",
+        "rating": "Avaliações a confirmar",
+        "fromLabel": "A partir de",
+        "price": "R$ 120",
+        "unit": "Por adulto",
+        "cta": "Ver experiência"
+      },
+      {
+        "slug": "rio-de-janeiro",
+        "image": "c54d24ff59f195bd.png",
+        "destination": "Rio de Janeiro · City Tour · Dia inteiro",
+        "title": "Descubra o Rio de Janeiro",
+        "essentials": "Dia inteiro · Guia bilíngue",
+        "included": "Cristo Redentor e almoço",
+        "rating": "Avaliações a confirmar",
+        "fromLabel": "Preço",
+        "price": "Consultar",
+        "unit": "Por pessoa",
+        "cta": "Ver experiência"
+      }
+    ],
+    "mapTitle": "Explore Búzios",
+    "mapSubtitle": "Localize as praias e os pontos de interesse da península.",
+    "mapEyebrow": "ARMAÇÃO DOS BÚZIOS",
+    "mapPanelTitle": "Praias e pontos de interesse",
+    "mapDescription": "Explore o mapa para se orientar antes do passeio.",
+    "mapHighlights": "Alguns pontos do mapa",
+    "points": [
+      {
+        "letter": "A",
+        "name": "Estátua Brigitte Bardot"
+      },
+      {
+        "letter": "B",
+        "name": "Praia da Ferradura"
+      },
+      {
+        "letter": "D",
+        "name": "Praia Azedinha"
+      },
+      {
+        "letter": "E",
+        "name": "Praia do Forno"
+      },
+      {
+        "letter": "G",
+        "name": "Praia dos Ossos"
+      },
+      {
+        "letter": "K",
+        "name": "Praia João Fernandinho"
+      }
+    ],
+    "mapCTA": "Abrir no Google Maps",
+    "mapCredit": "Mapa: Tripomatic (CC BY 4.0) · Dados © OpenStreetMap contributors (ODbL)",
+    "adLabel": "PUBLICIDADE · EXEMPLO DE PARCERIA",
+    "adTitle": "Sabores à beira-mar",
+    "adDiscount": "10% de desconto",
+    "adDescription": "Restaurante de exemplo em Búzios. Um benefício para viajantes da Sol de Viajes.",
+    "adCTA": "Consultar desconto pelo WhatsApp",
+    "adNote": "Oferta ilustrativa. Condições a confirmar.",
+    "footerName": "Sol Loiello",
+    "footerRole": "Agente de viagens e curadora de experiências turísticas",
+    "footerBio": "Com mais de 15 anos de experiência em turismo, planejo viagens e seleciono cada experiência para que você descubra o Brasil de forma autêntica, próxima e memorável.",
+    "footerCTA": "Consultar pelo WhatsApp",
+    "instagram": [
+      "Instagram",
+      "Fotos e novidades"
+    ],
+    "tiktok": [
+      "TikTok",
+      "Vídeos e passeios"
+    ],
+    "compare": [
+      "ComparaPIX",
+      "Converta reais em pesos argentinos"
+    ]
+  },
+  "en": {
+    "brand": "Sol de Viajes",
+    "eyebrow": "ARRAIAL DO CABO",
+    "heroTitle": "Discover the Brazilian Caribbean",
+    "heroLines": [
+      "Discover the",
+      "Brazilian",
+      "Caribbean"
+    ],
+    "heroDescription": "Crystal-clear water, white sand beaches and an unforgettable boat trip. Transfer and buffet lunch included.",
+    "explore": "Explore experience",
+    "destinations": [
+      "Cabo Frio",
+      "Rio de Janeiro"
+    ],
+    "catalogTitle": "Choose your experience",
+    "catalogDescription": "From the sea to the city: four ways to discover the region.",
+    "filters": [
+      "All",
+      "Arraial",
+      "Cabo Frio",
+      "Búzios",
+      "Rio de Janeiro"
+    ],
+    "cards": [
+      {
+        "slug": "arraial-do-cabo",
+        "image": "316102b968c80415.png",
+        "destination": "Arraial do Cabo · Full Day",
+        "title": "Brazilian Caribbean",
+        "essentials": "4 h sailing · Licensed guides",
+        "included": "Boat, transfer and lunch",
+        "rating": "Reviews pending",
+        "fromLabel": "From",
+        "price": "R$ 240",
+        "unit": "Per person + fees",
+        "cta": "View experience"
+      },
+      {
+        "slug": "cabo-frio",
+        "image": "b293570607a70314.png",
+        "destination": "Cabo Frio · Land tour",
+        "title": "Cabo Frio beaches",
+        "essentials": "Approx. 10 h · Bilingual guide",
+        "included": "Transfer and buffet lunch",
+        "rating": "Reviews pending",
+        "fromLabel": "From",
+        "price": "R$ 260",
+        "unit": "Per person",
+        "cta": "View experience"
+      },
+      {
+        "slug": "buzios",
+        "image": "e6d51a663c8d8cc9.png",
+        "destination": "Búzios · Boat trip",
+        "title": "Liberta Catamaran",
+        "essentials": "Approx. 3 h · Trilingual guides",
+        "included": "12 beaches, 3 stops",
+        "rating": "Reviews pending",
+        "fromLabel": "From",
+        "price": "R$ 120",
+        "unit": "Per adult",
+        "cta": "View experience"
+      },
+      {
+        "slug": "rio-de-janeiro",
+        "image": "c54d24ff59f195bd.png",
+        "destination": "Rio de Janeiro · Full-day City Tour",
+        "title": "Discover Rio de Janeiro",
+        "essentials": "Full day · Bilingual guide",
+        "included": "Christ the Redeemer + lunch",
+        "rating": "Reviews pending",
+        "fromLabel": "Price",
+        "price": "Ask us",
+        "unit": "Per person",
+        "cta": "View experience"
+      }
+    ],
+    "mapTitle": "Explore Búzios",
+    "mapSubtitle": "Find the beaches and points of interest on the peninsula.",
+    "mapEyebrow": "ARMAÇÃO DOS BÚZIOS",
+    "mapPanelTitle": "Beaches and points of interest",
+    "mapDescription": "Explore the map to find your way around before your trip.",
+    "mapHighlights": "Map highlights",
+    "points": [
+      {
+        "letter": "A",
+        "name": "Estátua Brigitte Bardot"
+      },
+      {
+        "letter": "B",
+        "name": "Praia da Ferradura"
+      },
+      {
+        "letter": "D",
+        "name": "Praia Azedinha"
+      },
+      {
+        "letter": "E",
+        "name": "Praia do Forno"
+      },
+      {
+        "letter": "G",
+        "name": "Praia dos Ossos"
+      },
+      {
+        "letter": "K",
+        "name": "Praia João Fernandinho"
+      }
+    ],
+    "mapCTA": "Open in Google Maps",
+    "mapCredit": "Map: Tripomatic (CC BY 4.0) · Data © OpenStreetMap contributors (ODbL)",
+    "adLabel": "SPONSORED · PARTNERSHIP EXAMPLE",
+    "adTitle": "Flavors by the sea",
+    "adDiscount": "10% off",
+    "adDescription": "Example restaurant in Búzios. A benefit for Sol de Viajes travelers.",
+    "adCTA": "Ask about the discount on WhatsApp",
+    "adNote": "Illustrative offer. Terms to be confirmed.",
+    "footerName": "Sol Loiello",
+    "footerRole": "Travel agent and travel experience curator",
+    "footerBio": "With over 15 years of experience in tourism, I design trips and select each experience so you can discover Brazil in an authentic, personal and memorable way.",
+    "footerCTA": "Ask on WhatsApp",
+    "instagram": [
+      "Instagram",
+      "Photos and updates"
+    ],
+    "tiktok": [
+      "TikTok",
+      "Videos and tours"
+    ],
+    "compare": [
+      "ComparaPIX",
+      "Convert Brazilian reais to Argentine pesos"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+---
+import '../styles/global.css';
+interface Props { title: string; description?: string; lang?: string; detail?: boolean }
+const {title,description='Experiencias turísticas en Búzios, Arraial do Cabo, Cabo Frio y Río de Janeiro.',lang='es',detail=false}=Astro.props;
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content={description}/>
+  <meta name="theme-color" content="#204a46"/>
+  <title>{title} | Sol de Viajes</title>
+</head>
+<body class:list={[detail && 'bg-cream lg:bg-cream font-detail']}>
+  <slot/>
+</body>
+</html>

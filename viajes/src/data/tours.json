@@ -1,0 +1,356 @@
+[
+  {
+    "slug": "arraial-do-cabo",
+    "gallery": [
+      "Arraial do Cabo · vista aérea",
+      "Praia do Forno",
+      "Prainhas do Pontal do Atalaia"
+    ],
+    "destination": "Arraial do Cabo · Full Day",
+    "title": "Descubre el Caribe brasileño",
+    "rating": "Opiniones por confirmar",
+    "description": "Navega entre aguas cristalinas, playas de arena blanca y formaciones naturales. Completa el día con un almuerzo buffet frente al mar y una parada de playa en Cabo Frio.",
+    "essentials": [
+      {
+        "label": "Duración",
+        "value": "4 h de navegación"
+      },
+      {
+        "label": "Horario",
+        "value": "Recogida desde las 08:15 h"
+      },
+      {
+        "label": "Idioma",
+        "value": "Guías autorizados"
+      },
+      {
+        "label": "Salida",
+        "value": "Posadas de Búzios"
+      }
+    ],
+    "itinerary": [
+      {
+        "title": "Recogida en Búzios",
+        "description": "Traslado de 35 km por tierra hasta Arraial y conexión al muelle."
+      },
+      {
+        "title": "Ilha do Farol",
+        "description": "40 min aprox. · Desembarco sujeto a autorización de la Marina."
+      },
+      {
+        "title": "Praia do Forno",
+        "description": "20 min · Parada para snorkel."
+      },
+      {
+        "title": "Prainhas do Pontal do Atalaia",
+        "description": "Playas de aguas cristalinas."
+      },
+      {
+        "title": "Gruta Azul, Piedra del Gorila y Fenda de Nossa Senhora",
+        "description": "Recorrido panorámico desde el barco."
+      },
+      {
+        "title": "Almuerzo frente a Praia do Foguete",
+        "description": "40 min · Buffet incluido."
+      },
+      {
+        "title": "Praia do Foguete",
+        "description": "30 min de playa y regreso a Búzios."
+      }
+    ],
+    "includes": [
+      "Traslado de ida y vuelta y conexión al muelle",
+      "Barco de dos pisos, tobogán, bote de apoyo y flotadores",
+      "Chalecos salvavidas para adultos y niños; baños",
+      "Entretenimiento y guías autorizados",
+      "Almuerzo buffet frente a la playa"
+    ],
+    "optional": [
+      "Máscara y snorkel; chalecos para buceo",
+      "Fotografía profesional",
+      "Bebidas y brochettes a bordo",
+      "Bebidas y postres en el restaurante"
+    ],
+    "fees": "Reserva ecológica: R$ 15 (en efectivo). Entrada a Arraial: R$ 10. Total por persona con tasas obligatorias: R$ 265.",
+    "before": [
+      "Ropa liviana, traje de baño, toalla y protector solar.",
+      "Desembarco en botes de apoyo con chalecos; no es necesario saber nadar.",
+      "El itinerario puede modificarse o cancelarse por clima. Ilha do Farol depende de la Marina.",
+      "No se permiten conservadoras ni bolsas térmicas a bordo."
+    ],
+    "ratingText": "Las opiniones reales se incorporarán cuando estén disponibles.",
+    "meeting": "Recogida en las posadas de Búzios a partir de las 08:15 h. Punto exacto a coordinar.",
+    "mapLocation": "Posadas de Búzios",
+    "total": "R$ 265 con tasas obligatorias",
+    "card": {
+      "slug": "arraial-do-cabo",
+      "image": "316102b968c80415.png",
+      "destination": "Arraial do Cabo · Full Day",
+      "title": "Descubre el Caribe brasileño",
+      "essentials": "4 h de navegación · Guías autorizados",
+      "included": "Barco, traslado y almuerzo",
+      "rating": "Opiniones por confirmar",
+      "fromLabel": "Desde",
+      "price": "R$ 240",
+      "unit": "Por persona + tasas",
+      "cta": "Ver experiencia"
+    }
+  },
+  {
+    "slug": "cabo-frio",
+    "gallery": [
+      "Ilha do Japonês · Cabo Frio",
+      "Praia das Conchas",
+      "Almuerzo"
+    ],
+    "destination": "Cabo Frio · Full Day terrestre",
+    "title": "Playas de Cabo Frio",
+    "rating": "Opiniones por confirmar",
+    "description": "Un paseo terrestre para conocer playas de aguas tranquilas, descubrir Ilha do Japonês y disfrutar de un almuerzo buffet con parrilla.",
+    "essentials": [
+      {
+        "label": "Duración",
+        "value": "10 h aprox."
+      },
+      {
+        "label": "Horario",
+        "value": "Lun, mié y vie · 08:00–18:00 aprox."
+      },
+      {
+        "label": "Idioma",
+        "value": "Guía bilingüe"
+      },
+      {
+        "label": "Salida",
+        "value": "Recogida a coordinar"
+      }
+    ],
+    "itinerary": [
+      {
+        "title": "Ilha do Japonês",
+        "description": "1 hora · Cruce en barco taxi opcional."
+      },
+      {
+        "title": "Praia do Peró",
+        "description": "1 hora · Caminata opcional."
+      },
+      {
+        "title": "Praia das Conchas",
+        "description": "1 hora de playa."
+      },
+      {
+        "title": "Almuerzo",
+        "description": "Buffet con parrilla incluida."
+      },
+      {
+        "title": "Shopping Park Lagos",
+        "description": "1 hora · Tiempo libre."
+      }
+    ],
+    "includes": [
+      "Traslado de ida y vuelta",
+      "Guía bilingüe",
+      "Almuerzo buffet con parrilla"
+    ],
+    "optional": [
+      "Cruce a la isla en barco taxi: R$ 20 ida y vuelta por persona",
+      "Caminata en Peró",
+      "Bebidas y postres"
+    ],
+    "fees": null,
+    "before": [
+      "Paseo terrestre, no es embarcado.",
+      "Llevar protector solar, gorra o sombrero, zapatillas y repelente para la caminata opcional."
+    ],
+    "ratingText": "Las opiniones reales se incorporarán cuando estén disponibles.",
+    "meeting": "Punto de recogida a coordinar con la agencia.",
+    "mapLocation": "Recogida a coordinar",
+    "total": null,
+    "card": {
+      "slug": "cabo-frio",
+      "image": "b293570607a70314.png",
+      "destination": "Cabo Frio · Full Day terrestre",
+      "title": "Playas de Cabo Frio",
+      "essentials": "10 h aprox. · Guía bilingüe",
+      "included": "Traslado y almuerzo buffet",
+      "rating": "Opiniones por confirmar",
+      "fromLabel": "Desde",
+      "price": "R$ 260",
+      "unit": "Por persona",
+      "cta": "Ver experiencia"
+    }
+  },
+  {
+    "slug": "buzios",
+    "gallery": [
+      "Catamarán Liberta · Búzios",
+      "3 paradas de baño",
+      "A bordo"
+    ],
+    "destination": "Búzios · Paseo marítimo",
+    "title": "Catamarán Liberta",
+    "rating": "Opiniones por confirmar",
+    "description": "Navega por 12 playas de Búzios, con tres paradas para nadar. Disfruta de vistas panorámicas, música, un DJ y espacio para compartir la experiencia con amigos o en familia.",
+    "essentials": [
+      {
+        "label": "Duración",
+        "value": "3 h aprox."
+      },
+      {
+        "label": "Horario",
+        "value": "Salidas diarias · 12:00 h"
+      },
+      {
+        "label": "Idioma",
+        "value": "Guías trilingües"
+      },
+      {
+        "label": "Salida",
+        "value": "Muelle del centro de Búzios"
+      }
+    ],
+    "itinerary": [
+      {
+        "title": "Embarque",
+        "description": "Muelle del centro de Búzios, salida a las 12:00 h."
+      },
+      {
+        "title": "12 playas de Búzios",
+        "description": "Recorrido panorámico por la costa."
+      },
+      {
+        "title": "3 paradas de baño",
+        "description": "Nado y snorkel opcional."
+      },
+      {
+        "title": "A bordo",
+        "description": "Bar, pista de baile y DJ."
+      }
+    ],
+    "includes": [
+      "Embarcación de 250 m² con capacidad para 220 personas",
+      "Recorrido por 12 playas y 3 paradas de baño",
+      "Guías en portugués, español e inglés",
+      "DJ y pista de baile"
+    ],
+    "optional": [
+      "Snorkel (consultar condiciones)",
+      "Consumos en el bar (consultar condiciones)"
+    ],
+    "fees": "Adultos: R$ 120 · Niños de 6 a 10 años: R$ 60 · Niños de 0 a 5 años: gratis.",
+    "before": [
+      "Duración promedio de 3 horas.",
+      "Ideal para turistas individuales, grupos y familias."
+    ],
+    "ratingText": "Las opiniones reales se incorporarán cuando estén disponibles.",
+    "meeting": "Embarque en el muelle del centro de Búzios. Ubicación exacta por confirmar.",
+    "mapLocation": "Muelle del centro de Búzios",
+    "total": null,
+    "card": {
+      "slug": "buzios",
+      "image": "e6d51a663c8d8cc9.png",
+      "destination": "Búzios · Paseo marítimo",
+      "title": "Catamarán Liberta",
+      "essentials": "3 h aprox. · Guías trilingües",
+      "included": "12 playas y 3 paradas",
+      "rating": "Opiniones por confirmar",
+      "fromLabel": "Desde",
+      "price": "R$ 120",
+      "unit": "Por adulto",
+      "cta": "Ver experiencia"
+    }
+  },
+  {
+    "slug": "rio-de-janeiro",
+    "gallery": [
+      "Cristo Redentor · Río de Janeiro",
+      "Catedral Metropolitana y Escalera de Selarón",
+      "Arcos da Lapa y Santa Teresa"
+    ],
+    "destination": "Río de Janeiro · City Tour · Full Day",
+    "title": "Descubre Río de Janeiro",
+    "rating": "Opiniones por confirmar",
+    "description": "Un día entre los mayores íconos de Río: el Cristo Redentor, la Escalera de Selarón y Copacabana, además de los paisajes y contrastes de la ciudad.",
+    "essentials": [
+      {
+        "label": "Duración",
+        "value": "Día completo"
+      },
+      {
+        "label": "Horario",
+        "value": "Recogida desde las 07:00 h"
+      },
+      {
+        "label": "Idioma",
+        "value": "Guía bilingüe"
+      },
+      {
+        "label": "Salida",
+        "value": "Posadas de Búzios"
+      }
+    ],
+    "itinerary": [
+      {
+        "title": "Puente Río-Niterói",
+        "description": "Traslado hacia Río de Janeiro."
+      },
+      {
+        "title": "Maracanã y Sambódromo",
+        "description": "Fotos exteriores del estadio; entrada opcional."
+      },
+      {
+        "title": "Catedral Metropolitana y Escalera de Selarón",
+        "description": "Visita al centro y almuerzo buffet."
+      },
+      {
+        "title": "Arcos da Lapa y Santa Teresa",
+        "description": "Recorrido hacia Corcovado con vista de Morro dos Prazeres."
+      },
+      {
+        "title": "Cristo Redentor",
+        "description": "Entrada incluida."
+      },
+      {
+        "title": "Lagoa, Ipanema, Arpoador y Copacabana",
+        "description": "Vista panorámica, paso por Cantagalo y Leme; parada de fotos en Av. Atlántica."
+      },
+      {
+        "title": "Monumento Estácio de Sá",
+        "description": "Panorámica de la Bahía de Guanabara, Urca y Pão de Açúcar para quienes regresan o van a Santos Dumont."
+      }
+    ],
+    "includes": [
+      "Cristo Redentor (entrada incluida)",
+      "Almuerzo buffet variado",
+      "Guía bilingüe español / portugués",
+      "Transporte ejecutivo"
+    ],
+    "optional": [
+      "Entrada al Maracanã: R$ 75",
+      "Bebidas y postres"
+    ],
+    "fees": null,
+    "before": [
+      "Modalidad OUT: finalizar en hotel en Copacabana o Aeropuerto Santos Dumont.",
+      "Niños hasta 4 años gratis, con documento.",
+      "Para contratar, informar nombre completo y número de documento de todos los pasajeros."
+    ],
+    "ratingText": "Las opiniones reales se incorporarán cuando estén disponibles.",
+    "meeting": "Recogida en las posadas de Búzios desde las 07:00 h, comenzando por João Fernandes.",
+    "mapLocation": "Posadas de Búzios",
+    "total": null,
+    "card": {
+      "slug": "rio-de-janeiro",
+      "image": "c54d24ff59f195bd.png",
+      "destination": "Río de Janeiro · City Tour · Full Day",
+      "title": "Descubre Río de Janeiro",
+      "essentials": "Día completo · Guía bilingüe",
+      "included": "Cristo Redentor y almuerzo",
+      "rating": "Opiniones por confirmar",
+      "fromLabel": "Precio",
+      "price": "Consultar",
+      "unit": "Por persona",
+      "cta": "Ver experiencia"
+    }
+  }
+]
