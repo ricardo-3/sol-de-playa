@@ -9,7 +9,10 @@ import {asset,url,mapsUrl,contact,whatsappUrl} from '../data/config';
 const {lang = 'es'} = Astro.props;
 const t = homes[lang as keyof typeof homes];
 const detailHref=(slug:string)=>url('experiencias/'+slug+'/')+(lang==='es'?'':'?from='+lang);
-const mapHref=mapsUrl('Playas y puntos de interés');
+const mapLocation='Armação dos Búzios, Rio de Janeiro, Brasil';
+const mapHref='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapLocation);
+// Inserción pública de Google Maps: no usa una clave de API ni una cuenta de facturación.
+const mapEmbed='https://www.google.com/maps?q='+encodeURIComponent(mapLocation)+'&z=13&hl='+lang+'&output=embed';
 const adMessage='Hola, vi el anuncio del restaurante aliado en Sol de Viajes. Quisiera consultar por el 10% de descuento y las condiciones. ¡Gracias!';
 ---
 <Base title={t.catalogTitle} lang={lang} description={t.heroDescription}>
@@ -55,9 +58,9 @@ const adMessage='Hola, vi el anuncio del restaurante aliado en Sol de Viajes. Qu
         <p class="section-description">{t.mapSubtitle}</p>
       </div>
       <div class="grid grid-cols-1 gap-5 rounded-[20px] border border-line bg-white p-3.5 shadow-panel lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:gap-6 lg:p-4">
-        <a href={mapHref} target="_blank" rel="noopener noreferrer" class="relative flex items-center justify-center overflow-hidden rounded-xl bg-mist shadow-card aspect-[1024/724] lg:aspect-auto lg:min-h-[350px]">
-          <img src={asset('d86d0bd042ed6ca1.png')} alt={t.mapTitle} loading="lazy" class="block h-full w-full object-contain"/>
-        </a>
+        <div class="relative w-full min-w-0 h-[310px] overflow-hidden rounded-xl bg-mist shadow-card sm:h-[350px] lg:h-auto lg:min-h-[350px]">
+          <iframe src={mapEmbed} title={t.mapTitle+' · Google Maps'} loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="absolute inset-0 block h-full w-full border-0"></iframe>
+        </div>
         <div class="flex flex-col gap-3.5 lg:justify-center lg:p-3">
           <p class="text-xs font-semibold tracking-wide text-[#395f64] lg:text-sm">{t.mapEyebrow}</p>
           <h3 class="font-heading text-[23px] font-bold text-deep lg:text-[27px]">{t.mapPanelTitle}</h3>
@@ -65,13 +68,12 @@ const adMessage='Hola, vi el anuncio del restaurante aliado en Sol de Viajes. Qu
           <div class="flex flex-col gap-2.5">
             <h4 class="text-sm font-semibold text-deep lg:text-base">{t.mapHighlights}</h4>
             <ul class="grid grid-cols-1 gap-2 sm:grid-cols-2">
-              {t.points.map(p=><li><a href={mapsUrl(p.name)} target="_blank" rel="noopener noreferrer" class="group flex min-h-11 items-center gap-2 rounded-lg border border-line bg-cream px-2.5 py-2 text-sm font-medium text-deep shadow-card hover:bg-mist"><span class="size-[26px] shrink-0 rounded-full bg-deep text-white grid place-items-center text-xs font-semibold">{p.letter}</span><span class="flex-1">{p.name}</span><Icon name="arrow" class="size-4"/></a></li>)}
+              {t.points.map(p=><li><a href={mapsUrl(p.name)} target="_blank" rel="noopener noreferrer" class="group flex min-h-11 items-center gap-2 rounded-lg border border-line bg-cream px-2.5 py-2 text-sm font-medium text-deep shadow-card hover:bg-mist"><span class="flex-1">{p.name}</span><Icon name="arrow" class="size-4"/></a></li>)}
             </ul>
           </div>
           <a class="btn-primary min-h-12 lg:self-start lg:px-6" href={mapHref} target="_blank" rel="noopener noreferrer">{t.mapCTA}<Icon name="whiteArrow"/></a>
         </div>
       </div>
-      <p class="text-[11px] leading-4 text-muted lg:text-xs">{t.mapCredit}</p>
     </section>
     <!-- La promoción permanece explícitamente identificada como ejemplo. -->
     <section class="flex flex-col gap-4 rounded-[20px] border border-line bg-white p-3.5 shadow-panel lg:grid lg:grid-cols-2 lg:items-center lg:gap-6 lg:p-4">
