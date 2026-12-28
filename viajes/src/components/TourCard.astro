@@ -4,25 +4,27 @@ import Icon from './Icon.astro';
 const {tour, compact = false, lang = 'es'} = Astro.props;
 const href = url('experiencias/'+tour.slug+'/')+(lang==='es'?'':'?from='+lang);
 ---
-<article data-tour={tour.slug} class:list={['flex min-w-0 flex-col gap-4 rounded-[22px] border border-line bg-white p-4 shadow-card', !compact && 'lg:rounded-[33px] lg:p-[18px] lg:gap-[15px] lg:min-h-[min(61.5vw,943.5px)]']}>
-  <a href={href} class="block overflow-hidden rounded-2xl lg:rounded-[24px]">
-    <img src={asset(tour.image)} alt={tour.destination} loading="lazy" decoding="async" class:list={['block w-full object-cover aspect-[329/271]', !compact && 'lg:aspect-[627/514]']}/>
+<article data-tour={tour.slug} class="tour-card group flex h-full min-w-0 flex-col rounded-[18px] border border-line bg-white shadow-card">
+  <a href={href} class="block overflow-hidden rounded-t-[17px]">
+    <img src={asset(tour.image)} alt={tour.destination} loading="lazy" decoding="async" class="block w-full object-cover aspect-[16/9] sm:aspect-[16/10] lg:aspect-[16/9] transition-transform duration-300 group-hover:scale-[1.025]"/>
   </a>
-  <div class="flex flex-col gap-1.5">
-    <p class="text-[13px] font-medium leading-[19px] text-muted lg:text-[21px] lg:leading-[30px]">{tour.destination}</p>
-    <h3 class:list={['font-heading text-[21px] leading-[27px] font-semibold text-deep',!compact && 'lg:text-[33px] lg:leading-[43.5px]']}>{tour.title}</h3>
-  </div>
-  <ul class:list={['flex flex-col gap-2.5 text-[13px] leading-5 text-ink', !compact && 'lg:text-[21px] lg:leading-[33px] lg:gap-3']}>
-    <li class="flex min-h-[26px] items-center gap-2.5"><Icon name="clock"/><span>{tour.essentials}</span></li>
-    <li class="flex min-h-[26px] items-center gap-2.5"><Icon name="check"/><span>{tour.included}</span></li>
-    <li class="flex min-h-[26px] items-center gap-2.5"><Icon name="star"/><span class="text-muted">{tour.rating}</span></li>
-  </ul>
-  <div class="mt-auto border-t border-line pt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-3 min-h-[95px] lg:min-h-[124px]">
-    <div class="flex min-w-0 flex-col gap-0.5">
-      <p class="text-xs leading-[17px] text-muted lg:text-[19px] lg:leading-[28px]">{tour.fromLabel}</p>
-      <p class:list={['font-heading text-[26px] leading-[30px] font-bold text-deep',!compact && 'lg:text-[37.5px] lg:leading-[48px]']}>{tour.price}</p>
-      <p class="text-xs leading-[17px] text-muted lg:text-[18px] lg:leading-[27px]">{tour.unit}</p>
+  <div class="flex flex-1 flex-col gap-3 p-4">
+    <div class="flex flex-col gap-1">
+      <p class="text-[13px] font-medium leading-5 text-muted">{tour.destination}</p>
+      <h3 class="font-heading text-[19px] leading-[25px] font-bold tracking-[-.35px] text-deep"><a href={href} class="hover:underline underline-offset-4">{tour.title}</a></h3>
     </div>
-    <a href={href} class:list={['btn-primary min-h-[52px] flex-1 min-w-[148px] max-w-[176px]',!compact && 'lg:max-w-[300px] lg:text-[19px] lg:min-h-[72px] lg:rounded-[18px]']} aria-label={tour.cta+' · '+tour.title}>{tour.cta}<Icon name="whiteArrow"/></a>
+    <ul class="flex flex-col gap-2 text-[14px] leading-5 text-ink">
+      <li class="flex items-start gap-2"><Icon name="clock" class="mt-0.5 size-[18px]"/><span>{tour.essentials}</span></li>
+      <li class="flex items-start gap-2"><Icon name="check" class="mt-0.5 size-[18px]"/><span>{tour.included}</span></li>
+      <li class="flex items-start gap-2"><Icon name="star" class="mt-0.5 size-[18px]"/><span class="text-muted">{tour.rating}</span></li>
+    </ul>
+    <div class:list={['mt-auto flex items-center flex-wrap justify-between gap-x-3 gap-y-2 border-t border-line pt-3', compact ? 'sm:flex-col sm:items-stretch' : 'lg:flex-col lg:items-stretch']}>
+      <div class="flex min-w-0 flex-col">
+        <p class="text-xs leading-4 text-muted">{tour.fromLabel}</p>
+        <p class="font-heading text-[24px] leading-8 font-bold text-deep tracking-[-.5px]">{tour.price}</p>
+        <p class="text-xs leading-4 text-muted">{tour.unit}</p>
+      </div>
+      <a href={href} class="btn-primary min-h-11 flex-1 whitespace-normal" aria-label={tour.cta+' · '+tour.title}>{tour.cta}<Icon name="whiteArrow" class="size-4"/></a>
+    </div>
   </div>
 </article>

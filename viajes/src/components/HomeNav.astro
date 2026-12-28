@@ -1,0 +1,47 @@
+---
+import {url} from '../data/config';
+const {lang = 'es', brand} = Astro.props;
+const locales = [{lang:'es',label:'Español',path:''},{lang:'pt',label:'Português',path:'pt/'},{lang:'en',label:'English',path:'en/'}];
+const labels = {
+  es:{nav:'Navegación principal',experiences:'Experiencias',map:'Mapa',contact:'Contacto',language:'Idioma',consult:'Consultar'},
+  pt:{nav:'Navegação principal',experiences:'Passeios',map:'Mapa',contact:'Contato',language:'Idioma',consult:'Consultar'},
+  en:{nav:'Main navigation',experiences:'Experiences',map:'Map',contact:'Contact',language:'Language',consult:'Enquire'}
+}[lang as 'es'|'pt'|'en'];
+const links = [{href:'#experiencias',label:labels.experiences},{href:'#mapa',label:labels.map},{href:'#contacto',label:labels.contact}];
+---
+<header class="sticky top-0 z-30 bg-page/95 backdrop-blur-md pt-[max(10px,env(safe-area-inset-top))] pb-2.5">
+  <div class="shell">
+    <nav class="rounded-[16px] border border-line bg-white/95 shadow-card px-3 py-2 sm:px-4" aria-label={labels.nav}>
+      <div class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-2 lg:grid-cols-[1fr_auto_1fr]">
+        <a href={url(lang==='es'?'':lang+'/')} class="min-w-0 text-deep font-heading font-extrabold text-[17px] leading-tight tracking-[-.45px] sm:text-xl">{brand}</a>
+        <div class="col-start-1 col-span-2 row-start-2 flex justify-around items-center border-t border-line mt-2 pt-1 lg:col-start-2 lg:col-span-1 lg:row-start-1 lg:justify-center lg:border-none lg:mt-0 lg:pt-0 lg:gap-2">
+          {links.map(link=><a class="nav-link flex-1 lg:flex-none" href={link.href}>{link.label}</a>)}
+        </div>
+        <div class="col-start-2 row-start-1 flex items-center justify-end gap-2 lg:col-start-3">
+          <div class="hs-dropdown relative inline-flex [--placement:bottom-end] [--strategy:absolute]">
+            <button id="language-menu" type="button" class="hs-dropdown-toggle btn-secondary px-2.5 sm:px-3" aria-haspopup="menu" aria-expanded="false" aria-label={labels.language}>
+              <span class="uppercase">{lang}</span><span aria-hidden="true" class="text-xs transition-transform hs-dropdown-open:rotate-180">⌄</span>
+            </button>
+            <div class="hs-dropdown-menu hidden z-50 mt-2 min-w-[160px] rounded-xl border border-line bg-white p-1.5 shadow-panel" role="menu" aria-labelledby="language-menu">
+              {locales.map(l=><a href={url(l.path)} lang={l.lang} hreflang={l.lang} role="menuitem" aria-current={l.lang===lang?'true':undefined} class:list={['flex min-h-11 items-center justify-between gap-2 rounded-lg px-3 py-2 text-sm text-deep hover:bg-mist',l.lang===lang&&'bg-mist font-semibold']}>{l.label}{l.lang===lang&&<span aria-hidden="true">✓</span>}</a>)}
+            </div>
+          </div>
+          <button type="button" data-consult class="btn-primary px-3 sm:px-4"><span>{labels.consult}</span></button>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+<script>
+  import '@preline/dropdown';
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('.nav-link')];
+  const sections = links.map(link=>document.querySelector(link.hash)).filter(Boolean) as HTMLElement[];
+  if(sections.length){
+    const update = () => {
+      let current = sections.filter(s => s.getBoundingClientRect().top <= parseFloat(getComputedStyle(s).scrollMarginTop) + 12).at(-1);
+      if(window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 8) current=sections.at(-1);
+      links.forEach(link=> link.hash===('#'+current?.id)?link.setAttribute('aria-current','location'):link.removeAttribute('aria-current'));
+    };
+    window.addEventListener('scroll',update,{passive:true}); update();
+  }
+</script>

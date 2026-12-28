@@ -1,38 +1,53 @@
 @import url('@fontsource-variable/dm-sans');
 @import url('@fontsource-variable/manrope');
 @import "tailwindcss";
+@import "@preline/dropdown/variants.css";
+@source "../../node_modules/@preline/dropdown/index.js";
 
 @theme {
   --color-deep: #204a46;
   --color-ink: #243632;
   --color-muted: #526862;
   --color-cream: #f8f8f1;
-  --color-line: #dce5dd;
+  --color-line: #d9e2db;
   --color-mist: #e6ebe5;
+  --color-page: #f3f5f1;
   --font-sans: "DM Sans Variable", sans-serif;
   --font-heading: "Manrope Variable", sans-serif;
-  --shadow-panel: 0 1px 2px #1639320a, 0 3px 9px #1639320d, 0 10px 32px #16393217;
-  --shadow-card: 0 2px 4px #16393208, 0 6px 12px #1639320d;
-  --shadow-button: inset 0 1px 1px #ffffff38, inset 0 -1px 2px #204a462b, 0 2px 4px #173c3821, 0 5px 10px #173c380e;
+  --shadow-panel: 0 2px 4px #1639320a, 0 7px 20px #16393213, 0 14px 36px #1639320a;
+  --shadow-card: 0 1px 2px #1639320d, 0 4px 12px #16393212;
+  --shadow-raised: 0 3px 6px #16393212, 0 10px 24px #1639321c;
+  --shadow-button: inset 0 1px 1px #ffffff38, 0 2px 4px #173c3826, 0 4px 9px #173c3812;
 }
 
 @layer base {
   html { scroll-behavior: smooth; }
-  body { @apply m-0 bg-[#f4f4f4] text-ink font-sans antialiased lg:bg-white; }
+  body { @apply m-0 bg-page text-ink font-sans antialiased; }
   a, button { -webkit-tap-highlight-color: transparent; }
   button { @apply cursor-pointer; }
   :focus-visible { outline: 3px solid #aa822a; outline-offset: 3px; }
   [hidden] { display: none !important; }
 }
 @layer components {
-  .shell { @apply mx-auto w-full max-w-[1536px] px-4 lg:px-[50px]; }
-  .btn, .btn-primary, .btn-secondary { @apply inline-flex min-h-11 justify-center items-center gap-2 rounded-xl px-3.5 py-2.5 text-sm font-semibold leading-5 transition-colors text-center; }
+  .shell { @apply mx-auto w-full max-w-[1320px] px-4 sm:px-6 lg:px-8; }
+  .btn, .btn-primary, .btn-secondary { @apply inline-flex min-h-11 justify-center items-center gap-2 rounded-[10px] px-3.5 py-2.5 text-sm font-semibold leading-5 transition-colors text-center; }
   .btn-primary { @apply bg-linear-to-b from-[#32635d] to-deep border border-deep text-white shadow-button hover:brightness-110; }
   .btn-secondary { @apply border border-line bg-white text-deep shadow-card hover:bg-cream; }
-  .section-heading { @apply font-heading text-[29px] leading-[36px] font-semibold tracking-[-.7px] text-deep lg:text-[43px] lg:leading-[52px] lg:tracking-[-1.15px]; }
-  .section-description { @apply mt-1 text-[15px] leading-[22px] font-medium text-muted lg:text-[17px] lg:leading-[26px] lg:font-normal; }
-  .photo-pending { @apply bg-linear-to-br from-[#edf2ec] to-[#dce5df] rounded-xl grid place-items-center text-center text-[14px] leading-5 text-[#395f64] px-3; }
-  .detail-section { @apply border-t border-line py-6 lg:py-8; }
-  .detail-title { @apply font-heading text-[24px] leading-8 font-semibold tracking-[-.45px] text-deep lg:text-[26px] lg:leading-[34px]; }
+  .section-heading { @apply font-heading text-[27px] leading-[34px] font-bold tracking-[-.7px] text-deep lg:text-[34px] lg:leading-[42px] lg:tracking-[-1px]; }
+  .section-description { @apply mt-1.5 text-[15px] leading-[22px] text-muted lg:text-base lg:leading-6; }
+  .tour-card { transition: box-shadow .2s ease, transform .2s ease; }
+  .tour-card:focus-within { box-shadow: var(--shadow-raised); }
+  .photo-pending { @apply bg-linear-to-br from-[#edf2ec] to-[#dce5df] border border-line rounded-xl shadow-card grid place-items-center text-center text-[14px] leading-5 text-[#395f64] px-3; }
+  .detail-section { @apply border-t border-line py-5 lg:py-6; }
+  .detail-title { @apply font-heading text-[22px] leading-[30px] font-bold tracking-[-.45px] text-deep lg:text-[24px] lg:leading-8; }
+  .nav-link { @apply inline-flex min-h-11 items-center justify-center gap-1.5 rounded-lg px-2.5 text-sm font-semibold text-deep hover:bg-mist; }
+  .nav-link[aria-current="location"] { @apply bg-mist text-deep; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (hover: hover) and (pointer: fine) {
+  .tour-card:hover { box-shadow: var(--shadow-raised); transform: translateY(-2px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .tour-card, .tour-card img { transition: none; }
+  .tour-card:hover, .tour-card:hover img { transform: none; }
+}
