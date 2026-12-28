@@ -36,23 +36,17 @@ const adMessage='Hola, vi el anuncio del restaurante aliado en Sol de Viajes. Qu
         </a>)}
       </div>
     </section>
-    <!-- Catálogo: tarjetas fluidas, acciones separadas y filtros accesibles. -->
-    <section id="experiencias" class="scroll-mt-36 lg:scroll-mt-28">
-      <div class="flex flex-col gap-4 xl:flex-row xl:items-end xl:justify-between xl:gap-6">
-        <div>
-          <h2 class="section-heading">{t.catalogTitle}</h2>
-          <p class="section-description">{t.catalogDescription}</p>
-        </div>
-        <div class="grid grid-cols-6 gap-2 sm:flex sm:flex-wrap xl:justify-end" role="group" aria-label={t.catalogTitle}>
-          {t.filters.map((label,i)=><button class:list={['btn px-2.5 sm:px-3',i<3?'col-span-2':'col-span-3',i===0?'btn-primary':'btn-secondary']} aria-pressed={i===0?'true':'false'} data-filter={i===0?'all':t.cards[i-1].slug}><span data-check hidden={i!==0}>✓</span>{label}</button>)}
-        </div>
+    <!-- Catálogo: todas las experiencias disponibles, sin controles redundantes. -->
+    <section id="experiencias" class="scroll-mt-24">
+      <div>
+        <h2 class="section-heading">{t.catalogTitle}</h2>
+        <p class="section-description">{t.catalogDescription}</p>
       </div>
       <div id="catalog" class="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 md:gap-5 lg:grid-cols-3 xl:grid-cols-4">
         {t.cards.map(tour=><TourCard tour={tour} lang={lang}/>)}
       </div>
-      <p id="filter-status" class="sr-only" aria-live="polite"></p>
     </section>
-    <section id="mapa" class="scroll-mt-36 lg:scroll-mt-28 flex flex-col gap-4">
+    <section id="mapa" class="scroll-mt-24 flex flex-col gap-4">
       <div>
         <h2 class="section-heading">{t.mapTitle}</h2>
         <p class="section-description">{t.mapSubtitle}</p>
@@ -87,7 +81,7 @@ const adMessage='Hola, vi el anuncio del restaurante aliado en Sol de Viajes. Qu
         <p class="text-xs text-muted">{t.adNote}</p>
       </div>
     </section>
-    <footer id="contacto" class="scroll-mt-36 lg:scroll-mt-28 rounded-[20px] bg-deep p-5 text-white shadow-panel lg:grid lg:grid-cols-[1fr_1.05fr] lg:items-center lg:gap-8 lg:p-7">
+    <footer id="contacto" class="scroll-mt-24 rounded-[20px] bg-deep p-5 text-white shadow-panel lg:grid lg:grid-cols-[1fr_1.05fr] lg:items-center lg:gap-8 lg:p-7">
       <div class="flex flex-col gap-3">
         <h2 class="font-heading text-[27px] font-bold leading-9 lg:text-[30px]">{t.footerName}</h2>
         <p class="text-[#e8edb9] font-semibold text-[15px]">{t.footerRole}</p>
@@ -105,21 +99,3 @@ const adMessage='Hola, vi el anuncio del restaurante aliado en Sol de Viajes. Qu
   </main>
   <ConsultDialog lang={lang}/>
 </Base>
-<script>
-  const buttons = document.querySelectorAll<HTMLButtonElement>('[data-filter]');
-  const cards = document.querySelectorAll<HTMLElement>('[data-tour]');
-  const status = document.querySelector('#filter-status');
-  buttons.forEach(button => button.addEventListener('click', () => {
-    const value = button.dataset.filter;
-    buttons.forEach(b => {
-      const active = b === button;
-      b.setAttribute('aria-pressed', String(active));
-      b.classList.toggle('btn-primary', active);
-      b.classList.toggle('btn-secondary', !active);
-      const check=b.querySelector<HTMLElement>('[data-check]'); if(check)check.hidden=!active;
-    });
-    let count=0;
-    cards.forEach(card => { card.hidden = value !== 'all' && card.dataset.tour !== value; if(!card.hidden)count++; });
-    if(status)status.textContent=String(count);
-  }));
-</script>

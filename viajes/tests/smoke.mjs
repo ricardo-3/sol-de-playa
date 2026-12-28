@@ -6,16 +6,14 @@ const base=process.env.TEST_URL||'http://127.0.0.1:4321';
 for(const width of [320,393,768,1536]) {
  const page=await browser.newPage({viewport:{width,height:width>800?960:852}});
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.route(url=>url.hostname==='www.google.com'&&url.pathname==='/maps'&&url.searchParams.get('output')==='embed',route=>route.fulfill({body:'',contentType:'text/html'}));
  await page.goto(base,{waitUntil:'networkidle'}); await page.evaluate(async()=>await document.fonts.ready);
  const overflow=await page.evaluate(()=>document.documentElement.scrollWidth > innerWidth);
  assert.equal(overflow,false,'Overflow home at '+width);
  const images=await page.locator('img').evaluateAll(imgs=>imgs.filter(i=>i.complete&&i.naturalWidth===0).map(i=>i.src));
  assert.deepEqual(images,[],'Broken images');
  assert.equal(await page.locator('[data-tour]:visible').count(),4);
- await page.locator('[data-filter="buzios"]').click();
- assert.equal(await page.locator('[data-tour]:visible').count(),1);
- assert.equal(await page.locator('[data-tour="buzios"]').isVisible(),true);
- await page.locator('[data-filter="all"]').click();
+ assert.equal(await page.locator('[data-filter], header [data-consult], header .nav-link').count(),0);
  await page.locator('[data-consult]').first().click();
  assert.equal(await page.locator('dialog').evaluate(el=>el.open),true);
  assert.match(await page.locator('dialog a').getAttribute('href'), /wa.me\/5522988265506/);

@@ -7,6 +7,7 @@ for(const width of [320,393,768,1024,1440,1536]){
   for(const lang of ['es','pt','en']){
     const page=await browser.newPage({viewport:{width,height:900},reducedMotion:'reduce'});
     const errors=[];page.on('pageerror',e=>errors.push(e.message));
+    await page.route(url=>url.hostname==='www.google.com'&&url.pathname==='/maps'&&url.searchParams.get('output')==='embed',route=>route.fulfill({body:'',contentType:'text/html'}));
     await page.goto(base+(lang==='es'?'':lang+'/'),{waitUntil:'networkidle'});
     await page.evaluate(()=>document.fonts.ready);
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,'Overflow '+lang+' '+width);
@@ -18,7 +19,10 @@ for(const width of [320,393,768,1024,1440,1536]){
     const dropdown=page.locator('#language-menu');
     await dropdown.click();
     await page.waitForFunction(()=>document.querySelector('#language-menu')?.getAttribute('aria-expanded')==='true',{},{timeout:2500});
-    assert.equal(await page.locator('[role="menuitem"]:visible').count(),3);
+    assert.equal(await page.locator('[role="menuitem"]:visible').count(),2);
+    assert.deepEqual((await page.locator('[role="menuitem"]').evaluateAll(items=>items.map(item=>item.getAttribute('hreflang')))).sort(),['es','pt','en'].filter(l=>l!==lang).sort());
+    assert.equal(await dropdown.innerText(),lang==='en'?'Languages':'Idiomas');
+    assert.equal(await page.locator('header [data-consult],header .nav-link,[data-filter]').count(),0);
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
     await page.keyboard.press('Escape');
     await page.waitForFunction(()=>document.querySelector('#language-menu')?.getAttribute('aria-expanded')==='false');
@@ -26,12 +30,8 @@ for(const width of [320,393,768,1024,1440,1536]){
     await page.waitForFunction(()=>document.querySelector('#language-menu')?.getAttribute('aria-expanded')==='true');
     await page.keyboard.press('Escape');
     await page.waitForFunction(()=>document.querySelector('#language-menu')?.getAttribute('aria-expanded')==='false');
-    await page.locator('a.nav-link[href="#experiencias"]').click();
-    await page.waitForFunction(()=> Math.abs(document.querySelector('#experiencias').getBoundingClientRect().top - parseFloat(getComputedStyle(document.querySelector('#experiencias')).scrollMarginTop)) < 4);
-    await page.waitForFunction(()=>document.querySelector('a.nav-link[href="#experiencias"]')?.getAttribute('aria-current')==='location');
-    await page.locator('[data-filter="cabo-frio"]').click();
-    assert.equal(await page.locator('[data-tour]:visible').count(),1);
-    await page.locator('[data-filter="all"]').click();
+    await page.locator('#experiencias').scrollIntoViewIfNeeded();
+    assert.equal(await page.locator('[data-tour]:visible').count(),4);
     if(lang==='es'){
       console.log('PASS',width,lang,columns+' col',bounds.map(b=>b.w+'x'+b.h).join(' '));
       if(width===393||width===1536){

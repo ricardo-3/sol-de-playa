@@ -40,8 +40,6 @@
   .photo-pending { @apply bg-linear-to-br from-[#edf2ec] to-[#dce5df] border border-line rounded-xl shadow-card grid place-items-center text-center text-[14px] leading-5 text-[#395f64] px-3; }
   .detail-section { @apply border-t border-line py-5 lg:py-6; }
   .detail-title { @apply font-heading text-[22px] leading-[30px] font-bold tracking-[-.45px] text-deep lg:text-[24px] lg:leading-8; }
-  .nav-link { @apply inline-flex min-h-11 items-center justify-center gap-1.5 rounded-lg px-2.5 text-sm font-semibold text-deep hover:bg-mist; }
-  .nav-link[aria-current="location"] { @apply bg-mist text-deep; }
 }
 @media (hover: hover) and (pointer: fine) {
   .tour-card:hover { box-shadow: var(--shadow-raised); transform: translateY(-2px); }
