@@ -88,7 +88,6 @@ const faqs=faqData[tour.slug as keyof typeof faqData];
           </div>
         </section>
         <section class="detail-section"><h2 class="detail-title">Más experiencias</h2><div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">{other.map(t=><div class="min-w-0"><TourCard tour={t.card} compact/></div>)}</div></section>
-        <footer class="border-t border-line pt-4 text-right"><a href={url('licencias-fotograficas/')} class="inline-flex min-h-11 items-center text-xs text-muted underline-offset-4 hover:underline">Licencias de imágenes</a></footer>
       </div>
       <aside class="hidden lg:block">
         <div class="sticky top-[120px] flex flex-col gap-3.5 rounded-[18px] border border-line bg-linear-to-b from-white to-[#f8faf7] p-5 shadow-panel">

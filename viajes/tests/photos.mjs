@@ -38,7 +38,7 @@ for(const width of [393,1536]){
    assert.equal(await faq.first().evaluate(d=>d.open),false);
    assert.equal(await faq.nth(1).evaluate(d=>d.open),true);
    assert.equal(await page.getByText('Créditos fotográficos',{exact:true}).count(),0);
-   assert.match(await page.getByRole('link',{name:'Licencias de imágenes'}).getAttribute('href'),/licencias-fotograficas\/$/);
+   assert.equal(await page.getByRole('link',{name:'Licencias de imágenes',exact:true}).count(),0);
    assert.deepEqual(errors,[]);
    await page.evaluate(()=>scrollTo(0,0));
    await page.waitForTimeout(350);

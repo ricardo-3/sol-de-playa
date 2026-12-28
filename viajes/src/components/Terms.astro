@@ -1,0 +1,82 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from './Icon.astro';
+import photoData from '../data/tour-photos.json';
+import tours from '../data/tours.json';
+import homes from '../data/home.json';
+import {url} from '../data/config';
+const {lang='es'}=Astro.props;
+const copy={
+  es:{
+    title:'Términos y condiciones',
+    back:'Volver a experiencias',
+    intro:'Información sobre las excursiones y el uso de las imágenes de Sol de Viajes.',
+    conditions:[
+      {title:'Consultas y contratación',text:'La disponibilidad, el horario y el punto exacto de recogida o embarque se coordinan con la agencia por WhatsApp. Antes de contratar, confirmá la forma de pago y las condiciones de modificación o cancelación de la experiencia.'},
+      {title:'Tarifas y servicios',text:'Los precios se indican en reales brasileños (R$). Las tarifas por edad, tasas obligatorias, inclusiones y servicios opcionales se detallan en la ficha de cada excursión.'},
+      {title:'Realización de las excursiones',text:'El itinerario de Arraial do Cabo puede modificarse o cancelarse por las condiciones climáticas o marítimas. El desembarco en Ilha do Farol está sujeto a la autorización de la Marina. Consultá las condiciones de cada paseo antes de reservar.'}
+    ],
+    photos:'Fotografías y licencias',
+    photoText:'Atribuciones de las imágenes utilizadas en el sitio. Se han adaptado el formato, el tamaño y el recorte visual para la web. Los títulos enlazan a las fotografías originales y sus autores y licencias se indican a continuación.'
+  },
+  pt:{
+    title:'Termos e condições',
+    back:'Voltar às experiências',
+    intro:'Informações sobre os passeios e o uso das imagens da Sol de Viajes.',
+    conditions:[
+      {title:'Consultas e contratação',text:'A disponibilidade, o horário e o local exato de embarque ou busca são combinados com a agência pelo WhatsApp. Antes de contratar, confirme a forma de pagamento e as condições de alteração ou cancelamento do passeio.'},
+      {title:'Preços e serviços',text:'Os preços são indicados em reais brasileiros (R$). As tarifas por idade, taxas obrigatórias, serviços incluídos e opcionais são detalhados na página de cada passeio.'},
+      {title:'Realização dos passeios',text:'O roteiro de Arraial do Cabo pode ser alterado ou cancelado devido às condições climáticas ou marítimas. O desembarque na Ilha do Farol está sujeito à autorização da Marinha. Consulte as condições de cada experiência antes de reservar.'}
+    ],
+    photos:'Fotografias e licenças',
+    photoText:'Atribuições das imagens utilizadas no site. O formato, o tamanho e o recorte visual foram adaptados para a web. Os títulos vinculam as fotografias originais, com seus autores e licenças.'
+  },
+  en:{
+    title:'Terms and conditions',
+    back:'Back to experiences',
+    intro:'Information about the tours and the use of images on Sol de Viajes.',
+    conditions:[
+      {title:'Inquiries and booking',text:'Availability, pickup or boarding times and exact meeting locations are arranged with the agency on WhatsApp. Before booking, confirm payment arrangements and the conditions for changes or cancellations.'},
+      {title:'Prices and services',text:'Prices are displayed in Brazilian reais (R$). Age-based fares, mandatory fees, included services and optional extras are detailed on each tour page.'},
+      {title:'Tour operation',text:'The Arraial do Cabo itinerary may be changed or canceled due to weather or sea conditions. Landing at Ilha do Farol is subject to Navy authorization. Check the conditions of each tour before booking.'}
+    ],
+    photos:'Photographs and licenses',
+    photoText:'Attribution for images used on this website. Format, dimensions and visual cropping have been adapted for the web. Titles link to the original photographs, with their authors and licenses listed below.'
+  }
+}[lang as 'es'|'pt'|'en'];
+interface Photo {src:string; alt:string; title:string; author?:string;source?:string;license?:string;licenseUrl?:string}
+const assets:Record<string,Photo>=photoData.assets;
+const sections=tours.map(tour=>{
+  const set=photoData.tours[tour.slug as keyof typeof photoData.tours];
+  const title=homes[lang as keyof typeof homes].cards.find(card=>card.slug===tour.slug)?.title||tour.title;
+  return {title,photos:[...new Set([...set.gallery,...set.itinerary])].map(id=>assets[id])};
+});
+const home=lang==='es'?url():url(lang+'/');
+---
+<Base title={copy.title} detail lang={lang}>
+  <main class="shell max-w-[860px] py-6 lg:py-10">
+    <nav class="mb-6">
+      <a href={home} class="btn-secondary"><Icon name="back"/> {copy.back}</a>
+    </nav>
+    <h1 class="section-heading">{copy.title}</h1>
+    <p class="mt-3 text-[15px] leading-6 text-muted">{copy.intro}</p>
+    <div class="mt-6 flex flex-col gap-5 rounded-xl border border-line bg-white p-4 shadow-card sm:p-6">
+      {copy.conditions.map(({title,text},i)=><section class:list={[i>0&&'border-t border-line pt-5']}>
+        <h2 class="font-heading text-lg font-bold leading-6 text-deep">{title}</h2>
+        <p class="mt-2 text-[15px] leading-6 text-ink">{text}</p>
+      </section>)}
+    </div>
+    <section id="licencias-de-imagenes" class="mt-8 scroll-mt-6">
+      <h2 class="detail-title">{copy.photos}</h2>
+      <p class="mt-3 text-[15px] leading-6 text-muted">{copy.photoText}</p>
+      {sections.map(section=><section class="mt-4 rounded-xl border border-line bg-white p-4 shadow-card sm:p-6">
+        <h3 class="font-heading text-lg font-bold leading-6 text-deep">{section.title}</h3>
+        <ul class="mt-3 space-y-3 text-sm leading-6 text-muted">
+          {section.photos.map(photo=><li>
+            {photo.source?<><a href={photo.source} target="_blank" rel="noopener noreferrer" class="font-medium text-deep underline underline-offset-2">{photo.title}</a> · {photo.author} · <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer" class="underline underline-offset-2">{photo.license}</a></>:photo.title}
+          </li>)}
+        </ul>
+      </section>)}
+    </section>
+  </main>
+</Base>
