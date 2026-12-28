@@ -9,9 +9,9 @@ const labels = {
 ---
 <dialog id="consult" aria-labelledby="consult-title" class="m-auto w-[calc(100%-32px)] max-w-[350px] rounded-[20px] border border-line bg-cream p-5 text-ink shadow-panel backdrop:bg-deep/45">
   <div class="flex flex-col gap-3.5">
-    <h2 id="consult-title" class="font-display text-[26px] leading-8 text-deep">{labels.heading}</h2>
-    <p class="font-detail text-base leading-[25px]">{labels.message}</p>
-    <p class="font-detail text-sm leading-[21px] text-muted">{labels.note}</p>
+    <h2 id="consult-title" class="font-heading font-semibold text-[25px] leading-8 tracking-[-.45px] text-deep">{labels.heading}</h2>
+    <p class="font-sans text-base leading-[25px]">{labels.message}</p>
+    <p class="font-sans text-sm leading-[21px] text-muted">{labels.note}</p>
     <a href={whatsappUrl(labels.message)} target="_blank" rel="noopener noreferrer" class="btn-primary">{labels.open}</a>
     <form method="dialog"><button class="btn-secondary w-full">{labels.close}</button></form>
   </div>

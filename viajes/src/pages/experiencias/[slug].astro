@@ -11,7 +11,7 @@ const other=tours.filter(t=>t.slug!==tour.slug);
 ---
 <Base title={tour.title} description={tour.description} detail>
   <div class="mx-auto max-w-[1536px] px-4 lg:px-[50px]">
-    <header class="sticky top-0 z-20 py-2 bg-cream/95 backdrop-blur-sm">
+    <header class="sticky top-0 z-20 pt-[max(16px,env(safe-area-inset-top))] pb-2 lg:pt-6 lg:pb-3 bg-cream/95 backdrop-blur-sm">
       <nav class="flex items-center justify-between rounded-[20px] bg-linear-to-b from-white to-[#f8faf7] border border-line shadow-card px-3 py-2 lg:px-5" aria-label="Navegación">
         <a data-back class="btn border border-[#63867b] text-deep bg-white/50" href={url()}><Icon name="back"/><span class="lg:hidden">Atrás</span><span class="hidden lg:inline">Todas las experiencias</span></a>
         <button type="button" data-consult class="btn-primary"><span class="lg:hidden">WhatsApp</span><span class="hidden lg:inline">Consultar por WhatsApp</span></button>
@@ -26,7 +26,7 @@ const other=tours.filter(t=>t.slug!==tour.slug);
         </section>
         <section class="mt-6 flex flex-col gap-3 lg:mt-8">
           <p class="text-[14px] leading-[21px] font-semibold text-muted">{tour.destination}</p>
-          <h1 class="font-display text-[34px] leading-[1.2] text-deep lg:text-[48px]">{tour.title}</h1>
+          <h1 class="font-heading font-semibold text-[35px] leading-[40px] tracking-[-.7px] text-deep lg:text-[48px] lg:leading-[56px] lg:tracking-[-1.15px]">{tour.title}</h1>
           <p class="flex items-center gap-2 text-[14px] text-muted"><Icon name="star"/>{tour.rating}</p>
           <p class="text-base leading-[26px] text-ink">{tour.description}</p>
         </section>
@@ -34,25 +34,25 @@ const other=tours.filter(t=>t.slug!==tour.slug);
           {tour.essentials.map(d=><div class="flex flex-col gap-1.5 py-1.5 lg:p-4 lg:rounded-xl lg:border lg:border-line lg:bg-white lg:shadow-card"><span class="text-sm text-[#395f64]">{d.label}</span><strong class="text-sm text-deep font-semibold">{d.value}</strong></div>)}
         </section>
         <section class="detail-section">
-          <h2 class="detail-title uppercase lg:normal-case">Lo que vas a vivir</h2>
+          <h2 class="detail-title">Lo que vas a vivir</h2>
           <ol class="mt-4 flex flex-col gap-4">
             {tour.itinerary.map(stop=><li class="flex gap-3 lg:gap-4"><div class="photo-pending w-[88px] h-[84px] shrink-0 lg:w-[120px] lg:h-[95px]">Foto</div><div class="min-w-0"><h3 class="font-semibold text-deep leading-[21px]">{stop.title}</h3><p class="mt-1 text-base leading-[25px] text-ink">{stop.description}</p></div></li>)}
           </ol>
         </section>
         <div class="grid grid-cols-1 lg:grid-cols-2 lg:gap-8">
-          <section class="detail-section"><h2 class="detail-title uppercase">Qué incluye</h2><ul class="mt-3 flex flex-col gap-2.5">{tour.includes.map(text=><li class="flex items-start gap-2.5 text-base leading-[25px]"><span class="mt-1"><Icon name="check"/></span><span>{text}</span></li>)}</ul></section>
-          <section class="detail-section"><h2 class="detail-title uppercase">Opcionales y no incluido</h2><ul class="mt-3 flex flex-col gap-2.5">{tour.optional.map(text=><li class="flex items-start gap-2.5 text-base leading-[25px]"><span class="text-deep">·</span><span>{text}</span></li>)}</ul></section>
+          <section class="detail-section"><h2 class="detail-title">Qué incluye</h2><ul class="mt-3 flex flex-col gap-2.5">{tour.includes.map(text=><li class="flex items-start gap-2.5 text-base leading-[25px]"><span class="mt-1"><Icon name="check"/></span><span>{text}</span></li>)}</ul></section>
+          <section class="detail-section"><h2 class="detail-title">Opcionales y no incluido</h2><ul class="mt-3 flex flex-col gap-2.5">{tour.optional.map(text=><li class="flex items-start gap-2.5 text-base leading-[25px]"><span class="text-deep">·</span><span>{text}</span></li>)}</ul></section>
         </div>
-        {tour.fees && <section class="mb-6 rounded-2xl border border-line bg-[#e8eddf] p-4 lg:p-5"><h2 class="font-display text-[23px] leading-[29px] text-deep">TARIFAS Y TASAS</h2><p class="mt-2 leading-[25px]">{tour.fees}</p></section>}
-        <section class="detail-section"><h2 class="detail-title uppercase lg:normal-case">Antes de viajar</h2><ul class="mt-3 flex flex-col gap-2.5">{tour.before.map(text=><li class="flex gap-2.5 leading-[25px]"><span>·</span><span>{text}</span></li>)}</ul></section>
-        <section class="detail-section"><h2 class="detail-title uppercase lg:normal-case">Valoraciones</h2><p class="mt-3 leading-[25px] text-muted">{tour.ratingText}</p></section>
-        <section class="detail-section"><h2 class="detail-title uppercase lg:normal-case">Punto de encuentro</h2><p class="mt-3 leading-[25px]">{tour.meeting}</p><div class="photo-pending mt-6 h-[168px]"><span>MAPA PENDIENTE<br/>{tour.mapLocation}</span></div></section>
-        <section class="detail-section"><h2 class="detail-title uppercase lg:normal-case">Más experiencias</h2><div class="mt-4 flex snap-x snap-mandatory gap-3 overflow-x-auto pb-3 lg:grid lg:grid-cols-2 lg:overflow-visible">{other.map(t=><div class="w-full min-w-[min(100%,330px)] shrink-0 snap-start lg:min-w-0"><TourCard tour={t.card} compact/></div>)}</div></section>
+        {tour.fees && <section class="mb-6 rounded-2xl border border-line bg-[#e8eddf] p-4 lg:p-5"><h2 class="font-heading font-semibold text-[23px] leading-[29px] text-deep">Tarifas y tasas</h2><p class="mt-2 leading-[25px]">{tour.fees}</p></section>}
+        <section class="detail-section"><h2 class="detail-title">Antes de viajar</h2><ul class="mt-3 flex flex-col gap-2.5">{tour.before.map(text=><li class="flex gap-2.5 leading-[25px]"><span>·</span><span>{text}</span></li>)}</ul></section>
+        <section class="detail-section"><h2 class="detail-title">Valoraciones</h2><p class="mt-3 leading-[25px] text-muted">{tour.ratingText}</p></section>
+        <section class="detail-section"><h2 class="detail-title">Punto de encuentro</h2><p class="mt-3 leading-[25px]">{tour.meeting}</p><div class="photo-pending mt-6 h-[168px]"><span>MAPA PENDIENTE<br/>{tour.mapLocation}</span></div></section>
+        <section class="detail-section"><h2 class="detail-title">Más experiencias</h2><div class="mt-4 flex snap-x snap-mandatory gap-3 overflow-x-auto pb-3 lg:grid lg:grid-cols-2 lg:overflow-visible">{other.map(t=><div class="w-full min-w-[min(100%,330px)] shrink-0 snap-start lg:min-w-0"><TourCard tour={t.card} compact/></div>)}</div></section>
       </div>
       <aside class="hidden lg:block">
-        <div class="sticky top-[104px] flex flex-col gap-4 rounded-[20px] border border-line bg-linear-to-b from-white to-[#f8faf7] p-6 shadow-panel">
+        <div class="sticky top-[120px] flex flex-col gap-4 rounded-[20px] border border-line bg-linear-to-b from-white to-[#f8faf7] p-6 shadow-panel">
           <p class="text-sm font-semibold text-[#395f64]">{tour.destination}</p>
-          <div class="flex flex-col gap-1"><p class="text-sm text-muted">{tour.card.fromLabel}</p><p class="text-[36px] leading-[42px] font-bold text-deep">{tour.card.price}</p><p class="text-base text-muted">{tour.card.unit}</p></div>
+          <div class="flex flex-col gap-1"><p class="text-sm text-muted">{tour.card.fromLabel}</p><p class="font-heading text-[36px] leading-[42px] font-bold text-deep">{tour.card.price}</p><p class="text-base text-muted">{tour.card.unit}</p></div>
           {tour.total && <p class="text-sm font-semibold text-deep">{tour.total}</p>}
           <button data-consult type="button" class="btn-primary min-h-12">Consultar por WhatsApp<Icon name="whiteArrow"/></button>
           <p class="text-sm leading-[21px] text-muted">Consulta disponibilidad y condiciones con la agencia.</p>
@@ -62,7 +62,7 @@ const other=tours.filter(t=>t.slug!==tour.slug);
   </div>
   <div class="fixed bottom-0 left-0 z-30 w-full border-t border-line bg-linear-to-b from-white to-[#f8faf7] px-5 pt-5 pb-[max(20px,env(safe-area-inset-bottom))] shadow-panel lg:hidden">
     <div class="mx-auto flex max-w-[600px] flex-wrap items-center gap-3 justify-between">
-      <div class="min-w-0"><p class="text-[25px] font-bold leading-8 text-deep">{tour.card.price}</p><p class="text-[13px] leading-[19px] text-muted">{tour.card.unit}</p></div>
+      <div class="min-w-0"><p class="font-heading text-[25px] font-bold leading-8 text-deep">{tour.card.price}</p><p class="text-[13px] leading-[19px] text-muted">{tour.card.unit}</p></div>
       <button type="button" data-consult class="btn-primary min-h-[46px] flex-1 min-w-[165px] max-w-[230px]">Consultar por WhatsApp<Icon name="whiteArrow"/></button>
     </div>
   </div>

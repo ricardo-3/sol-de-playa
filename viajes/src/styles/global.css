@@ -1,7 +1,5 @@
 @import url('@fontsource-variable/dm-sans');
 @import url('@fontsource-variable/manrope');
-@import url('@fontsource-variable/open-sans');
-@import url('@fontsource/anton');
 @import "tailwindcss";
 
 @theme {
@@ -13,8 +11,6 @@
   --color-mist: #e6ebe5;
   --font-sans: "DM Sans Variable", sans-serif;
   --font-heading: "Manrope Variable", sans-serif;
-  --font-detail: "Open Sans Variable", sans-serif;
-  --font-display: Anton, sans-serif;
   --shadow-panel: 0 1px 2px #1639320a, 0 3px 9px #1639320d, 0 10px 32px #16393217;
   --shadow-card: 0 2px 4px #16393208, 0 6px 12px #1639320d;
   --shadow-button: inset 0 1px 1px #ffffff38, inset 0 -1px 2px #204a462b, 0 2px 4px #173c3821, 0 5px 10px #173c380e;
@@ -37,6 +33,6 @@
   .section-description { @apply mt-1 text-[15px] leading-[22px] font-medium text-muted lg:text-[17px] lg:leading-[26px] lg:font-normal; }
   .photo-pending { @apply bg-linear-to-br from-[#edf2ec] to-[#dce5df] rounded-xl grid place-items-center text-center text-[14px] leading-5 text-[#395f64] px-3; }
   .detail-section { @apply border-t border-line py-6 lg:py-8; }
-  .detail-title { @apply text-[26px] leading-8 font-display text-deep lg:font-detail lg:font-semibold lg:normal-case lg:text-[23px]; }
+  .detail-title { @apply font-heading text-[24px] leading-8 font-semibold tracking-[-.45px] text-deep lg:text-[26px] lg:leading-[34px]; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
